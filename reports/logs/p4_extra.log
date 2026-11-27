@@ -1,0 +1,89 @@
+[P4X_sym_lane] 16s  common MAE 103.75 MedAPE 1.819  mix MAE 104.18  new MAE 105.67
+[P4X_geo_sym] 8s  common MAE 105.01 MedAPE 1.826  mix MAE 105.30  new MAE 105.66
+[P4X_geo_sym_lane] 17s  common MAE 104.26 MedAPE 1.809  mix MAE 104.65  new MAE 105.66
+
+### p4x_scores
+| model        |   common_MAE |   common_MedAPE |   common_RMSE |   common_MAE_excl |   pooled_MAE |   pooled_MedAPE |   pooled_RMSE |   pooled_MAE_excl |   mix_MAE |   mix_MedAPE |   mix_RMSE |   mix_MAE_excl |   new_MAE |   new_MedAPE |   new_RMSE |   new_MAE_excl |   seen_MAE |   seen_MedAPE |   seen_RMSE |   seen_MAE_excl |   R1_MAE |   R2_MAE |   R3_MAE |   R4_MAE |   R5_MAE |   R6_MAE |
+|:-------------|-------------:|----------------:|--------------:|------------------:|-------------:|----------------:|--------------:|------------------:|----------:|-------------:|-----------:|---------------:|----------:|-------------:|-----------:|---------------:|-----------:|--------------:|------------:|----------------:|---------:|---------:|---------:|---------:|---------:|---------:|
+| a_none       |      115.269 |           2.471 |       626.230 |            73.018 |      149.452 |           3.609 |       634.917 |           107.753 |   115.373 |        2.473 |    625.303 |         73.136 |   114.323 |        2.496 |    600.585 |         73.515 |    115.517 |         2.470 |     628.692 |          73.084 |  159.138 |  203.912 |  186.182 |  119.284 |  108.928 |  117.470 |
+| e_od_lane    |      104.558 |           1.834 |       624.358 |            62.271 |      142.256 |           3.141 |       633.646 |           100.543 |   104.946 |        1.847 |    623.529 |         62.672 |   106.241 |        1.971 |    598.814 |         65.454 |    104.768 |         1.830 |     626.919 |          62.291 |  154.554 |  201.130 |  182.327 |  109.569 |   98.621 |  105.348 |
+| x_symmetric  |      104.339 |           1.837 |       624.161 |            62.056 |      142.156 |           3.150 |       633.553 |           100.445 |   104.696 |        1.845 |    623.345 |         62.426 |   105.675 |        1.946 |    598.627 |         64.880 |    104.562 |         1.831 |     626.735 |          62.089 |  154.232 |  201.449 |  182.383 |  109.047 |   98.255 |  105.581 |
+| sym_lane     |      103.747 |           1.819 |       623.997 |            61.462 |      141.796 |           3.138 |       633.355 |           100.084 |   104.184 |        1.831 |    623.203 |         61.911 |   105.675 |        1.946 |    598.627 |         64.880 |    103.979 |         1.815 |     626.574 |          61.504 |  154.141 |  201.347 |  182.180 |  108.695 |   97.663 |  104.747 |
+| geo_sym      |      105.010 |           1.826 |       624.732 |            62.710 |      143.677 |           3.159 |       634.426 |           101.959 |   105.299 |        1.837 |    623.842 |         63.015 |   105.662 |        1.913 |    598.777 |         64.876 |    105.249 |         1.826 |     627.279 |          62.760 |  157.002 |  203.815 |  184.314 |  109.881 |   98.358 |  106.649 |
+| geo_sym_lane |      104.264 |           1.809 |       624.521 |            61.962 |      143.190 |           3.140 |       634.173 |           101.472 |   104.652 |        1.821 |    623.661 |         62.366 |   105.662 |        1.913 |    598.777 |         64.876 |    104.514 |         1.808 |     627.073 |          62.022 |  156.840 |  203.597 |  184.000 |  109.347 |   97.614 |  105.688 |
+
+### p4x_paired
+| subset   | metric   |       A |       B |    diff |      lo |      hi | excludes_zero   | model        | ref         | scope   |
+|:---------|:---------|--------:|--------:|--------:|--------:|--------:|:----------------|:-------------|:------------|:--------|
+| all      | MAE      | 141.796 | 142.156 |  -0.360 |  -0.502 |  -0.220 | True            | sym_lane     | x_symmetric | pooled  |
+| all      | MedAPE   |   3.138 |   3.150 |  -0.012 |  -0.029 |   0.006 | False           | sym_lane     | x_symmetric | pooled  |
+| all      | RMSE     | 633.355 | 633.553 |  -0.197 |  -0.279 |  -0.112 | True            | sym_lane     | x_symmetric | pooled  |
+| all      | MAE      | 103.747 | 104.339 |  -0.591 |  -0.753 |  -0.383 | True            | sym_lane     | x_symmetric | common  |
+| all      | MedAPE   |   1.819 |   1.837 |  -0.018 |  -0.035 |  -0.004 | True            | sym_lane     | x_symmetric | common  |
+| all      | RMSE     | 623.997 | 624.161 |  -0.164 |  -0.273 |  -0.029 | True            | sym_lane     | x_symmetric | common  |
+| all      | MAE      | 104.184 | 104.696 |  -0.512 |  -0.657 |  -0.329 | True            | sym_lane     | x_symmetric | mix     |
+| all      | MedAPE   |   1.831 |   1.845 |  -0.013 |  -0.029 |  -0.003 | True            | sym_lane     | x_symmetric | mix     |
+| all      | RMSE     | 623.203 | 623.345 |  -0.142 |  -0.239 |  -0.019 | True            | sym_lane     | x_symmetric | mix     |
+| all      | MAE      | 105.675 | 105.675 |   0.000 |   0.000 |   0.000 | False           | sym_lane     | x_symmetric | new     |
+| all      | MedAPE   |   1.946 |   1.946 |   0.000 |   0.000 |   0.000 | False           | sym_lane     | x_symmetric | new     |
+| all      | RMSE     | 598.627 | 598.627 |   0.000 |   0.000 |   0.000 | False           | sym_lane     | x_symmetric | new     |
+| all      | MAE      | 141.796 | 142.256 |  -0.460 |  -0.696 |  -0.221 | True            | sym_lane     | e_od_lane   | pooled  |
+| all      | MedAPE   |   3.138 |   3.141 |  -0.004 |  -0.038 |   0.012 | False           | sym_lane     | e_od_lane   | pooled  |
+| all      | RMSE     | 633.355 | 633.646 |  -0.291 |  -0.541 |  -0.033 | True            | sym_lane     | e_od_lane   | pooled  |
+| all      | MAE      | 103.747 | 104.558 |  -0.811 |  -1.023 |  -0.573 | True            | sym_lane     | e_od_lane   | common  |
+| all      | MedAPE   |   1.819 |   1.834 |  -0.015 |  -0.031 |   0.002 | False           | sym_lane     | e_od_lane   | common  |
+| all      | RMSE     | 623.997 | 624.358 |  -0.361 |  -0.720 |   0.104 | False           | sym_lane     | e_od_lane   | common  |
+| all      | MAE      | 104.184 | 104.946 |  -0.762 |  -0.979 |  -0.504 | True            | sym_lane     | e_od_lane   | mix     |
+| all      | MedAPE   |   1.831 |   1.847 |  -0.016 |  -0.031 |  -0.000 | True            | sym_lane     | e_od_lane   | mix     |
+| all      | RMSE     | 623.203 | 623.529 |  -0.326 |  -0.663 |   0.106 | False           | sym_lane     | e_od_lane   | mix     |
+| all      | MAE      | 105.675 | 106.241 |  -0.567 |  -0.740 |  -0.367 | True            | sym_lane     | e_od_lane   | new     |
+| all      | MedAPE   |   1.946 |   1.971 |  -0.025 |  -0.037 |  -0.009 | True            | sym_lane     | e_od_lane   | new     |
+| all      | RMSE     | 598.627 | 598.814 |  -0.187 |  -0.378 |  -0.025 | True            | sym_lane     | e_od_lane   | new     |
+| all      | MAE      | 143.677 | 142.156 |   1.521 |   1.113 |   1.908 | True            | geo_sym      | x_symmetric | pooled  |
+| all      | MedAPE   |   3.159 |   3.150 |   0.009 |  -0.019 |   0.023 | False           | geo_sym      | x_symmetric | pooled  |
+| all      | RMSE     | 634.426 | 633.553 |   0.873 |   0.609 |   1.125 | True            | geo_sym      | x_symmetric | pooled  |
+| all      | MAE      | 105.010 | 104.339 |   0.671 |   0.298 |   1.101 | True            | geo_sym      | x_symmetric | common  |
+| all      | MedAPE   |   1.826 |   1.837 |  -0.010 |  -0.028 |   0.009 | False           | geo_sym      | x_symmetric | common  |
+| all      | RMSE     | 624.732 | 624.161 |   0.571 |   0.252 |   0.831 | True            | geo_sym      | x_symmetric | common  |
+| all      | MAE      | 105.299 | 104.696 |   0.603 |   0.244 |   0.981 | True            | geo_sym      | x_symmetric | mix     |
+| all      | MedAPE   |   1.837 |   1.845 |  -0.008 |  -0.027 |   0.008 | False           | geo_sym      | x_symmetric | mix     |
+| all      | RMSE     | 623.842 | 623.345 |   0.497 |   0.199 |   0.730 | True            | geo_sym      | x_symmetric | mix     |
+| all      | MAE      | 105.662 | 105.675 |  -0.013 |  -0.489 |   0.412 | False           | geo_sym      | x_symmetric | new     |
+| all      | MedAPE   |   1.913 |   1.946 |  -0.033 |  -0.061 |  -0.004 | True            | geo_sym      | x_symmetric | new     |
+| all      | RMSE     | 598.777 | 598.627 |   0.150 |  -0.253 |   0.518 | False           | geo_sym      | x_symmetric | new     |
+| all      | MAE      | 143.190 | 141.796 |   1.395 |   0.984 |   1.791 | True            | geo_sym_lane | sym_lane    | pooled  |
+| all      | MedAPE   |   3.140 |   3.138 |   0.002 |  -0.022 |   0.016 | False           | geo_sym_lane | sym_lane    | pooled  |
+| all      | RMSE     | 634.173 | 633.355 |   0.818 |   0.578 |   1.053 | True            | geo_sym_lane | sym_lane    | pooled  |
+| all      | MAE      | 104.264 | 103.747 |   0.517 |   0.150 |   0.938 | True            | geo_sym_lane | sym_lane    | common  |
+| all      | MedAPE   |   1.809 |   1.819 |  -0.010 |  -0.028 |   0.009 | False           | geo_sym_lane | sym_lane    | common  |
+| all      | RMSE     | 624.521 | 623.997 |   0.524 |   0.240 |   0.766 | True            | geo_sym_lane | sym_lane    | common  |
+| all      | MAE      | 104.652 | 104.184 |   0.468 |   0.113 |   0.844 | True            | geo_sym_lane | sym_lane    | mix     |
+| all      | MedAPE   |   1.821 |   1.831 |  -0.011 |  -0.028 |   0.008 | False           | geo_sym_lane | sym_lane    | mix     |
+| all      | RMSE     | 623.661 | 623.203 |   0.457 |   0.195 |   0.670 | True            | geo_sym_lane | sym_lane    | mix     |
+| all      | MAE      | 105.662 | 105.675 |  -0.013 |  -0.489 |   0.412 | False           | geo_sym_lane | sym_lane    | new     |
+| all      | MedAPE   |   1.913 |   1.946 |  -0.033 |  -0.061 |  -0.004 | True            | geo_sym_lane | sym_lane    | new     |
+| all      | RMSE     | 598.777 | 598.627 |   0.150 |  -0.253 |   0.518 | False           | geo_sym_lane | sym_lane    | new     |
+| all      | MAE      | 143.190 | 149.452 |  -6.261 |  -8.199 |  -4.163 | True            | geo_sym_lane | a_none      | pooled  |
+| all      | MedAPE   |   3.140 |   3.609 |  -0.469 |  -0.629 |  -0.306 | True            | geo_sym_lane | a_none      | pooled  |
+| all      | RMSE     | 634.173 | 634.917 |  -0.744 |  -1.730 |   0.140 | False           | geo_sym_lane | a_none      | pooled  |
+| all      | MAE      | 104.264 | 115.269 | -11.005 | -12.116 |  -9.823 | True            | geo_sym_lane | a_none      | common  |
+| all      | MedAPE   |   1.809 |   2.471 |  -0.662 |  -0.709 |  -0.610 | True            | geo_sym_lane | a_none      | common  |
+| all      | RMSE     | 624.521 | 626.230 |  -1.709 |  -3.109 |  -0.364 | True            | geo_sym_lane | a_none      | common  |
+| all      | MAE      | 104.652 | 115.373 | -10.721 | -11.824 |  -9.575 | True            | geo_sym_lane | a_none      | mix     |
+| all      | MedAPE   |   1.821 |   2.473 |  -0.652 |  -0.701 |  -0.604 | True            | geo_sym_lane | a_none      | mix     |
+| all      | RMSE     | 623.661 | 625.303 |  -1.642 |  -3.038 |  -0.302 | True            | geo_sym_lane | a_none      | mix     |
+| all      | MAE      | 105.662 | 114.323 |  -8.661 |  -9.713 |  -7.707 | True            | geo_sym_lane | a_none      | new     |
+| all      | MedAPE   |   1.913 |   2.496 |  -0.583 |  -0.645 |  -0.522 | True            | geo_sym_lane | a_none      | new     |
+| all      | RMSE     | 598.777 | 600.585 |  -1.808 |  -2.924 |  -0.820 | True            | geo_sym_lane | a_none      | new     |
+| all      | MAE      | 141.796 | 149.452 |  -7.656 |  -9.317 |  -5.897 | True            | sym_lane     | a_none      | pooled  |
+| all      | MedAPE   |   3.138 |   3.609 |  -0.471 |  -0.622 |  -0.297 | True            | sym_lane     | a_none      | pooled  |
+| all      | RMSE     | 633.355 | 634.917 |  -1.561 |  -2.615 |  -0.565 | True            | sym_lane     | a_none      | pooled  |
+| all      | MAE      | 103.747 | 115.269 | -11.522 | -12.533 | -10.596 | True            | sym_lane     | a_none      | common  |
+| all      | MedAPE   |   1.819 |   2.471 |  -0.652 |  -0.698 |  -0.600 | True            | sym_lane     | a_none      | common  |
+| all      | RMSE     | 623.997 | 626.230 |  -2.234 |  -3.791 |  -0.657 | True            | sym_lane     | a_none      | common  |
+| all      | MAE      | 104.184 | 115.373 | -11.190 | -12.175 | -10.252 | True            | sym_lane     | a_none      | mix     |
+| all      | MedAPE   |   1.831 |   2.473 |  -0.642 |  -0.689 |  -0.592 | True            | sym_lane     | a_none      | mix     |
+| all      | RMSE     | 623.203 | 625.303 |  -2.099 |  -3.631 |  -0.578 | True            | sym_lane     | a_none      | mix     |
+| all      | MAE      | 105.675 | 114.323 |  -8.648 |  -9.545 |  -7.836 | True            | sym_lane     | a_none      | new     |
+| all      | MedAPE   |   1.946 |   2.496 |  -0.551 |  -0.610 |  -0.492 | True            | sym_lane     | a_none      | new     |
+| all      | RMSE     | 598.627 | 600.585 |  -1.958 |  -3.052 |  -1.026 | True            | sym_lane     | a_none      | new     |

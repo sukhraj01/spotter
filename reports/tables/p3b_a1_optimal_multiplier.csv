@@ -1,0 +1,13 @@
+scope,model,labels,s_opt,MAE_at_opt,MAE_at_1,gain_vs_1
+common,FINAL,all rows,1.0045,100.9863,101.7234,0.7371
+common,FINAL,outlier rows removed,1.004,58.7564,59.4237,0.6674
+common,B3,all rows,1.0065,116.389,117.5538,1.1648
+common,B3,outlier rows removed,1.006,74.2249,75.2941,1.0691
+common,INCUMBENT,all rows,1.0045,102.9462,103.7474,0.8012
+common,INCUMBENT,outlier rows removed,1.0045,60.7316,61.4623,0.7307
+mix,FINAL,all rows,1.0045,101.3439,102.0996,0.7556
+mix,FINAL,outlier rows removed,1.0045,59.1291,59.8139,0.6848
+mix,B3,all rows,1.0065,116.4838,117.6513,1.1674
+mix,B3,outlier rows removed,1.006,74.3337,75.4052,1.0715
+mix,INCUMBENT,all rows,1.005,103.3513,104.1838,0.8325
+mix,INCUMBENT,outlier rows removed,1.0045,61.1507,61.9112,0.7605

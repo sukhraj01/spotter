@@ -1,0 +1,5 @@
+model,rows,random_5fold_MAE,lo,hi,n_rows
+candidate-final,all rows,119.459,108.573,131.303,48000
+candidate-final,rpm <= 4 rows,80.458,72.167,90.051,47660
+B3,all rows,131.105,121.353,141.441,48000
+B3,rpm <= 4 rows,92.156,85.192,100.171,47660

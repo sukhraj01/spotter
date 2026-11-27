@@ -1,0 +1,11 @@
+pair,H2
+logd x weight_abs,0.0915
+logd x city_o,0.004
+dow x city_d,0.0039
+logd x city_d,0.0036
+weight_abs x lane,0.0032
+logd x equip,0.0031
+city_d x lane,0.0021
+dow x lane,0.0018
+equip x lane,0.0011
+equip x weight_abs,0.0008

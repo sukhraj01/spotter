@@ -1,0 +1,28 @@
+independent runs: 1258s
+Traceback (most recent call last):
+  File "<repo>/scripts/p3b_a5_reproduce.py", line 93, in <module>
+    allrows.append(cmp_table("E3 paired vs incumbent (95% CI)", pd.DataFrame(rows), pe, ["model", "scope", "metric"], tol_abs=0.0051))
+                   ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/scripts/p3b_a5_reproduce.py", line 50, in cmp_table
+    m = mine.merge(orig, on=keys, suffixes=("_ind", "_orig")); rows = []
+  File "<repo>/.venv/lib/python3.14/site-packages/pandas/core/frame.py", line 10859, in merge
+    return merge(
+        self,
+    ...<11 lines>...
+        validate=validate,
+    )
+  File "<repo>/.venv/lib/python3.14/site-packages/pandas/core/reshape/merge.py", line 170, in merge
+    op = _MergeOperation(
+        left_df,
+    ...<10 lines>...
+        validate=validate,
+    )
+  File "<repo>/.venv/lib/python3.14/site-packages/pandas/core/reshape/merge.py", line 794, in __init__
+    ) = self._get_merge_keys()
+        ~~~~~~~~~~~~~~~~~~~~^^
+  File "<repo>/.venv/lib/python3.14/site-packages/pandas/core/reshape/merge.py", line 1298, in _get_merge_keys
+    right_keys.append(right._get_label_or_level_values(rk))
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^
+  File "<repo>/.venv/lib/python3.14/site-packages/pandas/core/generic.py", line 1914, in _get_label_or_level_values
+    raise KeyError(key)
+KeyError: 'model'

@@ -1,0 +1,150 @@
+n outliers 340 0.708%
+
+### g3_ratio_quantiles
+|   quantile |   ratio_outliers |   ratio_nonoutliers |
+|-----------:|-----------------:|--------------------:|
+|      0.010 |            2.220 |               0.866 |
+|      0.050 |            2.347 |               0.911 |
+|      0.100 |            2.484 |               0.930 |
+|      0.250 |            2.896 |               0.963 |
+|      0.500 |            3.367 |               1.000 |
+|      0.750 |            4.191 |               1.037 |
+|      0.900 |            4.728 |               1.070 |
+|      0.950 |            4.956 |               1.091 |
+|      0.990 |            5.188 |               1.128 |
+ratio outliers: min 2.12 max 5.42 mean 3.53 sd 0.83; n=340
+KDE peaks of ratio (value, density): [(np.float64(3.22), np.float64(1.51)), (np.float64(4.38), np.float64(1.18))]
+ratio rounded to 0.5:
+ 2.0     6
+2.5    61
+3.0    80
+3.5    70
+4.0    45
+4.5    47
+5.0    28
+5.5     3
+ratio CV: 0.23402505002777862  vs nonoutlier ratio CV: 0.08088283282734
+
+### g3_ratio_by_equipment
+| equipment   |   count |   mean |   std |   min |   25% |   50% |   75% |   max |
+|:------------|--------:|-------:|------:|------:|------:|------:|------:|------:|
+| Dry Van     | 197.000 |  3.494 | 0.817 | 2.204 | 2.853 | 3.331 | 4.117 | 5.136 |
+| Flatbed     |  63.000 |  3.584 | 0.769 | 2.189 | 3.021 | 3.452 | 4.230 | 5.159 |
+| Reefer      |  80.000 |  3.573 | 0.895 | 2.123 | 2.785 | 3.414 | 4.315 | 5.424 |
+rpm quantiles top: {0.9: 2.569, 0.99: 3.177, 0.992: 3.319, 0.995: 6.314, 0.999: 10.069} | max non-outlier rpm 3.5717410323709538 min outlier 4.057862674726105
+
+### g3_outlier_rate_by_feature
+| feature      | value          |     n |   n_out |   rate |
+|:-------------|:---------------|------:|--------:|-------:|
+| month        | 1              |  4918 |      41 |  0.008 |
+| month        | 2              |  4337 |      29 |  0.007 |
+| month        | 3              |  5036 |      34 |  0.007 |
+| month        | 4              |  4819 |      30 |  0.006 |
+| month        | 5              |  4913 |      25 |  0.005 |
+| month        | 6              |  4783 |      39 |  0.008 |
+| month        | 7              |  4912 |      36 |  0.007 |
+| month        | 8              |  4759 |      33 |  0.007 |
+| month        | 9              |  4670 |      34 |  0.007 |
+| month        | 10             |  4853 |      39 |  0.008 |
+| equipment    | Dry Van        | 27202 |     197 |  0.007 |
+| equipment    | Flatbed        |  8753 |      63 |  0.007 |
+| equipment    | Reefer         | 12045 |      80 |  0.007 |
+| distance     | (0, 150]       |   846 |       7 |  0.008 |
+| distance     | (150, 300]     |  3137 |      32 |  0.010 |
+| distance     | (300, 500]     |  6307 |      43 |  0.007 |
+| distance     | (500, 800]     |  9274 |      58 |  0.006 |
+| distance     | (800, 1200]    | 10210 |      80 |  0.008 |
+| distance     | (1200, 2000]   | 10679 |      79 |  0.007 |
+| distance     | (2000, 4000]   |  7547 |      41 |  0.005 |
+| weight_abs   | (0, 15000]     |  1032 |       7 |  0.007 |
+| weight_abs   | (15000, 25000] |  9215 |      60 |  0.007 |
+| weight_abs   | (25000, 35000] | 21437 |     160 |  0.007 |
+| weight_abs   | (35000, 45000] | 13652 |      95 |  0.007 |
+| weight_abs   | (45000, 47499] |  1160 |       7 |  0.006 |
+| weight_abs   | (47499, 47500] |  1204 |      11 |  0.009 |
+| market_index | (0.0, 0.8]     |   885 |       5 |  0.006 |
+| market_index | (0.8, 0.95]    | 11062 |      80 |  0.007 |
+| market_index | (0.95, 1.1]    | 15371 |     119 |  0.008 |
+| market_index | (1.1, 1.25]    | 10597 |      68 |  0.006 |
+| market_index | (1.25, 1.5]    |  9711 |      66 |  0.007 |
+| quote_signal | (0.0, 1.5]     |  1431 |      14 |  0.010 |
+| quote_signal | (1.5, 1.9]     | 11109 |      75 |  0.007 |
+| quote_signal | (1.9, 2.1]     | 14902 |     112 |  0.008 |
+| quote_signal | (2.1, 2.3]     | 12451 |      73 |  0.006 |
+| quote_signal | (2.3, 2.7]     |  6908 |      53 |  0.008 |
+| quote_signal | (2.7, 4.0]     |  1199 |      13 |  0.011 |
+lanes with any outlier: 324 of 4014 | top lanes by outlier count:
+                        count  sum      rate
+lane                                       
+Montgomery->Raleigh       16    2  0.125000
+Fort Wayne->Hartford      37    2  0.054054
+Mobile->Harrisburg         8    2  0.250000
+San Antonio->Columbia     22    2  0.090909
+Memphis->Atlanta          19    2  0.105263
+Tucson->Houston           19    2  0.105263
+Tucson->Phoenix           24    2  0.083333
+Tampa->Mobile             15    2  0.133333
+lane chi2 4027.6 df 4013 p=0.432
+pickup chi2 60.5 df 63 p=0.566
+delivery chi2 83.7 df 63 p=0.0418
+date chi2 303.1 df 303 p=0.487
+month chi2 6.0 df 9 p=0.739
+equipment chi2 0.4 df 2 p=0.801
+logit CV AUC 0.47829953592851326
+
+### g3_logit_coefs
+| feature    |   std_coef |
+|:-----------|-----------:|
+| wmiss      |     -0.155 |
+| logd       |     -0.092 |
+| wneg       |      0.068 |
+| eq_Reefer  |     -0.038 |
+| wcap       |      0.038 |
+| mi         |     -0.037 |
+| mimiss     |     -0.026 |
+| month      |      0.017 |
+| w          |      0.004 |
+| eq_Flatbed |     -0.004 |
+| qs         |      0.001 |
+HGB CV AUC (sanity, non-linear) 0.4695081274221816
+logit forward AUC (Jan-Aug -> Sep-Oct) 0.46424150177574836
+
+### g3_univariate_auc
+| feature    |   univariate_AUC |
+|:-----------|-----------------:|
+| logd       |            0.478 |
+| w          |            0.503 |
+| mi         |            0.490 |
+| qs         |            0.494 |
+| month      |            0.506 |
+| wcap       |            0.504 |
+| wneg       |            0.504 |
+| wmiss      |            0.497 |
+| mimiss     |            0.499 |
+| eq_Flatbed |            0.501 |
+| eq_Reefer  |            0.492 |
+
+### g3_outlier_share_per_fold
+| fold   |   train_outlier_share |   test_outlier_share |   test_n_outliers |
+|:-------|----------------------:|---------------------:|------------------:|
+| A      |                 0.007 |                0.007 |                64 |
+| B      |                 0.007 |                0.007 |                69 |
+| C      |                 0.007 |                0.008 |                73 |
+| R1     |                 0.007 |                0.007 |                64 |
+| R2     |                 0.007 |                0.007 |                71 |
+| R3     |                 0.007 |                0.007 |                63 |
+| R4     |                 0.007 |                0.007 |                67 |
+| R5     |                 0.007 |                0.008 |                75 |
+fold C B3: outliers 0.77% of rows = 38.1% of abs error, 92.2% of squared error
+count    340.000000
+mean       7.774636
+std        2.063038
+min        4.057863
+25%        6.176810
+50%        7.510395
+75%        9.113103
+max       14.125294
+Name: rpm, dtype: float64
+corr(log rate_outlier, log b1) among outliers: 0.9435063491868834
+corr(quote_signal vs ratio) among outliers SignificanceResult(statistic=np.float64(-0.014754353373862054), pvalue=np.float64(0.786337436799324))
+SEPARATION: max ratio among non-outliers 1.280; min ratio among outliers 2.123; rows with ratio>1.6: 340, all flagged: True

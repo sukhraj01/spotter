@@ -1,0 +1,5 @@
+flag,train_pct,val_pct
+weight_was_negative,0.6083333333333333,1.2083333333333333
+weight_at_cap,2.5083333333333333,2.5083333333333333
+weight_missing,0.625,1.375
+market_index_missing,0.7791666666666667,2.075

@@ -1,0 +1,23 @@
+{
+ "n_cities": 64,
+ "lambda_city_min": 2.0,
+ "lambda_city_max": 2.0,
+ "lambda_city_mean": 2.0,
+ "lambda_lane_mean": 10.0,
+ "min_n_ends": 569,
+ "median_n_ends": 1514.0,
+ "max_n_ends": 2406,
+ "n_lanes": 4014,
+ "median_lane_rows": 10.0,
+ "raw_sd": 0.016178864418478583,
+ "shrunk_sd": 0.01617349259170277,
+ "lane_raw_sd": 0.028787610643607048,
+ "lane_shrunk_sd": 0.007126940617062529,
+ "lane_median_weight_on_own_data": 0.5,
+ "lane_min_rows": 1,
+ "lane_max_rows": 39,
+ "lane_share_below_5_rows": 0.13378176382660686,
+ "n_unseen_cities": 8,
+ "max_abs_raw": 0.033218888158665145,
+ "max_abs_shrunk": 0.03320121612942451
+}

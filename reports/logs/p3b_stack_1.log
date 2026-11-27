@@ -1,0 +1,34 @@
+[P3B_B5] 22s, 36 fits
+  B5: common MAE 106.82 mix 106.58 new 103.01 pooled 143.86
+[P3B_C1a] 111s, 36 fits
+  C1a: common MAE 101.76 mix 102.17 new 103.41 pooled 140.36
+[P3B_C1b] 150s, 36 fits
+  C1b: common MAE 102.99 mix 103.33 new 103.90 pooled 140.60
+[P3B_C1c] 163s, 36 fits
+  C1c: common MAE 101.47 mix 101.84 new 102.84 pooled 140.22
+[P3B_C2b] 205s, 36 fits
+  C2b: common MAE 101.84 mix 102.20 new 103.09 pooled 140.46
+[P3B_C5] 164s, 36 fits
+  C5: common MAE 117.72 mix 117.00 new 111.56 pooled 164.59
+[P3B_A3_Ninf] 162s, 36 fits
+  A3_Ninf: common MAE 101.72 mix 101.98 new 102.06 pooled 140.40
+[P3B_A4_nodow] 171s, 36 fits
+  A4_nodow: common MAE 104.19 mix 104.56 new 105.47 pooled 141.80
+[P3B_A4_nolane] 69s, 36 fits
+  A4_nolane: common MAE 101.91 mix 102.26 new 103.09 pooled 140.51
+[P3B_A4_nocity] 1s, 36 fits
+  A4_nocity: common MAE 114.12 mix 114.22 new 112.80 pooled 147.48
+[P3B_B4a] 220s, 36 fits
+  B4a: common MAE 101.02 mix 101.39 new 102.33 pooled 139.92
+[P3B_B4c] 566s, 36 fits
+  B4c: common MAE 104.43 mix 104.71 new 104.89 pooled 130.26
+[P3B_C3b] 153s, 36 fits
+  C3b: common MAE 98.15 mix 98.77 new 101.21 pooled 136.67
+[P3B_C3a] 133s, 36 fits
+  C3a: common MAE 106.95 mix 107.21 new 107.26 pooled 133.25
+[P3B_C2a] 553s, 36 fits
+  C2a: common MAE 101.77 mix 102.14 new 103.07 pooled 140.44
+[P3B_C4_T1_nodist] 115s, 36 fits
+  C4_T1_nodist: common MAE 103.04 mix 103.47 new 104.93 pooled 141.12
+[P3B_C4_T1_legacy] 8s, 36 fits
+  C4_T1_legacy: common MAE 101.24 mix 101.60 new 102.51 pooled 140.02

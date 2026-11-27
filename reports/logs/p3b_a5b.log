@@ -1,0 +1,9 @@
+                               table  cells  exact_within_tol  max_abs_diff  max_rel_diff  discrepant_cells
+           E1a paired vs T0 (95% CI)    144               137      0.139707  8.337070e-01                 7
+                          E1a scores    130                98      0.772839  3.869000e-03                32
+          E1b level bias (pct, 2 dp)     72                72      0.000000  0.000000e+00                 0
+                          E1b scores    312               312      0.000499  2.480000e-04                 0
+        E2c LOO pooled MAE by lambda     20                20      0.000869  8.500000e-05                 0
+     E3 paired vs incumbent (95% CI)     72                72      0.000499  4.960239e+08                 0
+                           E3 scores     78                78      0.000498  2.480000e-04                 0
+E7 decision (98.75% CI vs candidate)     60                60      0.000050  1.228800e-02                 0

@@ -1,0 +1,5 @@
+model,fits,fits_with_zero_trees,rolling_fits_with_zero_trees,mean_trees_when_nonzero
+K1 residual L2 GBM (B2),36,22,2,42.7
+K5 residual Huber GBM (B2h),36,0,0,166.8
+K3 Huber GBM (B4d),36,0,0,604.1
+B1' L2 GBM,36,0,0,299.3

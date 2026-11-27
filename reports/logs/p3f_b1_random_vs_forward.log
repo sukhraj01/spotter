@@ -1,0 +1,52 @@
+fold 0 done 11s
+fold 1 done 22s
+fold 2 done 34s
+fold 3 done 46s
+fold 4 done 58s
+
+### p3f_b1_random_vs_forward
+| scope   | contrast                                                                                       |   estimate |      lo |      hi | excludes_zero   |   n_rows |   n_weeks |
+|:--------|:-----------------------------------------------------------------------------------------------|-----------:|--------:|--------:|:----------------|---------:|----------:|
+| common  | MAE final_forward                                                                              |    101.723 |  91.393 | 112.997 | True            |    28623 |        18 |
+| common  | MAE b3_forward                                                                                 |    117.554 | 107.408 | 128.179 | True            |    28623 |        18 |
+| common  | MAE final_random                                                                               |    100.574 |  90.641 | 111.187 | True            |    28623 |        18 |
+| common  | MAE b3_random                                                                                  |    116.613 | 106.479 | 126.680 | True            |    28623 |        18 |
+| common  | gap, candidate-final: random - forward                                                         |     -1.149 |  -2.568 |  -0.128 | True            |    28623 |        18 |
+| common  | gap, B3: random - forward                                                                      |     -0.941 |  -2.057 |  -0.200 | True            |    28623 |        18 |
+| common  | gain of candidate-final over B3 under forward evaluation (final - B3)                          |    -15.830 | -17.209 | -14.181 | True            |    28623 |        18 |
+| common  | gain of candidate-final over B3 under random CV (final - B3)                                   |    -16.038 | -17.387 | -14.503 | True            |    28623 |        18 |
+| common  | random CV vs forward gain (random gain - forward gain; positive = random shows a smaller gain) |     -0.208 |  -0.609 |   0.158 | False           |    28623 |        18 |
+| pooled  | MAE final_forward                                                                              |    140.400 | 121.126 | 161.360 | True            |    57746 |        31 |
+| pooled  | MAE b3_forward                                                                                 |    150.908 | 133.269 | 169.984 | True            |    57746 |        31 |
+| pooled  | MAE final_random                                                                               |    116.825 | 103.333 | 132.224 | True            |    57746 |        31 |
+| pooled  | MAE b3_random                                                                                  |    130.398 | 117.885 | 144.698 | True            |    57746 |        31 |
+| pooled  | gap, candidate-final: random - forward                                                         |    -23.576 | -32.788 | -14.636 | True            |    57746 |        31 |
+| pooled  | gap, B3: random - forward                                                                      |    -20.510 | -28.452 | -12.746 | True            |    57746 |        31 |
+| pooled  | gain of candidate-final over B3 under forward evaluation (final - B3)                          |    -10.508 | -12.849 |  -8.031 | True            |    57746 |        31 |
+| pooled  | gain of candidate-final over B3 under random CV (final - B3)                                   |    -13.574 | -15.328 | -11.900 | True            |    57746 |        31 |
+| pooled  | random CV vs forward gain (random gain - forward gain; positive = random shows a smaller gain) |     -3.066 |  -4.510 |  -1.661 | True            |    57746 |        31 |
+
+### p3f_b1_per_origin
+| origin   | model   |   forward_MAE |   random_MAE |     gap |      lo |      hi |   n_rows |
+|:---------|:--------|--------------:|-------------:|--------:|--------:|--------:|---------:|
+| R1       | final   |       153.486 |      100.524 | -52.963 | -65.733 | -36.966 |     9732 |
+| R1       | b3      |       160.341 |      114.726 | -45.616 | -56.098 | -32.968 |     9732 |
+| R2       | final   |       200.675 |      147.365 | -53.310 | -54.584 | -51.984 |     9696 |
+| R2       | b3      |       203.888 |      156.642 | -47.246 | -50.309 | -43.920 |     9696 |
+| R3       | final   |       181.172 |      150.620 | -30.552 | -34.465 | -25.221 |     9695 |
+| R3       | b3      |       186.928 |      160.585 | -26.343 | -30.221 | -21.868 |     9695 |
+| R4       | final   |       106.600 |      104.435 |  -2.165 |  -5.459 |   0.929 |     9671 |
+| R4       | b3      |       122.128 |      120.058 |  -2.070 |  -4.437 |   0.076 |     9671 |
+| R5       | final   |        95.634 |       95.364 |  -0.271 |  -0.568 |   0.018 |     9429 |
+| R5       | b3      |       111.306 |      111.390 |   0.084 |  -0.024 |   0.189 |     9429 |
+| R6       | final   |       102.800 |      101.813 |  -0.987 |  -1.503 |  -0.373 |     9523 |
+| R6       | b3      |       119.095 |      118.285 |  -0.810 |  -1.206 |  -0.364 |     9523 |
+
+### p3f_b1_random_cv_headline
+| model           | rows          |   random_5fold_MAE |      lo |      hi |   n_rows |
+|:----------------|:--------------|-------------------:|--------:|--------:|---------:|
+| candidate-final | all rows      |            119.459 | 108.573 | 131.303 |    48000 |
+| candidate-final | rpm <= 4 rows |             80.458 |  72.167 |  90.051 |    47660 |
+| B3              | all rows      |            131.105 | 121.353 | 141.441 |    48000 |
+| B3              | rpm <= 4 rows |             92.156 |  85.192 | 100.171 |    47660 |
+done 59s

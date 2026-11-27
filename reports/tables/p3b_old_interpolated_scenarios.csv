@@ -1,0 +1,4 @@
+metric,labels,level_error_pct,value,delta_vs_zero
+MAE,all rows (labels include outliers),-3,,15.3
+MAE,all rows (labels include outliers),-1,115.13,
+MAE,all rows (labels include outliers),1,121.64,

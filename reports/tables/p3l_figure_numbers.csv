@@ -1,0 +1,122 @@
+text,source
++1.98,E11 est
++1.99,p3i_weekday Thu
++12.39,E07 est
++12.6,"reports/tables/p3i_regression.csv {""key"": ""reefer_pct""} [value]"
++2.47,E10 est
++33.51,E01 est
++6.42,E06c drop (ratio rule T3)
++6.53,E16 est
++7.08,E07 est
++8.2,"reports/tables/p3i_regression.csv {""key"": ""flatbed_pct""} [value]"
+-0.3,p3f_b1 gap
+-1.0,p3f_b1 gap
+-1.1,p3f_b1 gap
+-1.42,E21 hi
+-1.71,E21 est
+-1.95,E21 lo
+-10.19,E18 lo
+-13.54,"reports/tables/p3f_headline_paired.csv {""metric"": ""MAE"", ""model"": ""candidate-v3"", ""ref"": ""B3"", ""scope"": ""pooled"", ""subset"": ""all""} [hi]"
+-15.97,"reports/tables/p3f_headline_paired.csv {""metric"": ""MAE"", ""model"": ""candidate-v3"", ""ref"": ""B3"", ""scope"": ""pooled"", ""subset"": ""all""} [diff]"
+-16.06,"reports/tables/p3f_headline_paired.csv {""metric"": ""MAE"", ""model"": ""candidate-v3"", ""ref"": ""B3"", ""scope"": ""new"", ""subset"": ""all""} [hi]"
+-17.48,"reports/tables/p3f_headline_paired.csv {""metric"": ""MAE"", ""model"": ""candidate-v3"", ""ref"": ""B3"", ""scope"": ""new"", ""subset"": ""all""} [diff]"
+-18.32,"reports/tables/p3f_headline_paired.csv {""metric"": ""MAE"", ""model"": ""candidate-v3"", ""ref"": ""B3"", ""scope"": ""pooled"", ""subset"": ""all""} [lo]"
+-18.81,"reports/tables/p3f_headline_paired.csv {""metric"": ""MAE"", ""model"": ""candidate-v3"", ""ref"": ""B3"", ""scope"": ""new"", ""subset"": ""all""} [lo]"
+-19.01,"reports/tables/p3f_headline_paired.csv {""metric"": ""MAE"", ""model"": ""candidate-v3"", ""ref"": ""B3"", ""scope"": ""mix"", ""subset"": ""all""} [hi]"
+-19.40,"reports/tables/p3f_headline_paired.csv {""metric"": ""MAE"", ""model"": ""candidate-v3"", ""ref"": ""B3"", ""scope"": ""seen"", ""subset"": ""all""} [hi]"
+-19.50,"reports/tables/p3f_headline_paired.csv {""metric"": ""MAE"", ""model"": ""candidate-v3"", ""ref"": ""B3"", ""scope"": ""common"", ""subset"": ""all""} [hi]"
+-2.2,p3f_b1 gap
+-2.95,E06c hi
+-20.59,"reports/tables/p3f_headline_paired.csv {""metric"": ""MAE"", ""model"": ""candidate-v3"", ""ref"": ""B3"", ""scope"": ""mix"", ""subset"": ""all""} [diff]"
+-21.02,"reports/tables/p3f_headline_paired.csv {""metric"": ""MAE"", ""model"": ""candidate-v3"", ""ref"": ""B3"", ""scope"": ""seen"", ""subset"": ""all""} [diff]"
+-21.07,"reports/tables/p3f_headline_paired.csv {""metric"": ""MAE"", ""model"": ""candidate-v3"", ""ref"": ""B3"", ""scope"": ""common"", ""subset"": ""all""} [diff]"
+-22.06,"reports/tables/p3f_headline_paired.csv {""metric"": ""MAE"", ""model"": ""candidate-v3"", ""ref"": ""B3"", ""scope"": ""mix"", ""subset"": ""all""} [lo]"
+-22.54,"reports/tables/p3f_headline_paired.csv {""metric"": ""MAE"", ""model"": ""candidate-v3"", ""ref"": ""B3"", ""scope"": ""seen"", ""subset"": ""all""} [lo]"
+-22.56,"reports/tables/p3f_headline_paired.csv {""metric"": ""MAE"", ""model"": ""candidate-v3"", ""ref"": ""B3"", ""scope"": ""common"", ""subset"": ""all""} [lo]"
+-23.6,p3f_b1 gap
+-3.57,E06c down-weight (C3b)
+-30.6,p3f_b1 gap
+-4.23,E06c lo
+-5.45,E18 hi
+-53.0,p3f_b1 gap
+-53.3,p3f_b1 gap
+-8.03,E18 est
+0.61,g2_flag_counts train_test
+0.63,g2_flag_counts train_test
+0.71,p3f_b2_summary sd x 100
+1.17,E10 lo
+1.21,g2_flag_counts validation
+1.38,g2_flag_counts validation
+1.62,p3f_b2_summary sd x 100
+1.78,E11 lo
+1.84,"reports/tables/p3i_rpm_equip_band.csv {""band_miles"": ""over 2,000"", ""equipment"": ""Dry Van""} [median_rpm]"
+10.79,E07 lo
+101,p3f_b1 MAE
+102,p3f_headline_scores R_MAE candidate-v3
+103,p3f_headline_scores R_MAE candidate-final
+104,p3f_b1 MAE
+107,p3f_headline_scores R_MAE candidate-final
+111,p3f_headline_scores R_MAE B3
+116.59,p3f_headline_paired B
+117,p3f_b1 MAE
+117.55,p3f_headline_paired B
+117.65,p3f_headline_paired B
+117.80,p3f_headline_paired B
+119,p3f_headline_scores R_MAE B3
+12.06,p3f_data_facts new_city_share_pct
+122,p3f_headline_scores R_MAE B3
+13.73,E07 hi
+134.94,p3f_headline_paired A
+"14,291",p3f_data_facts R_train_rows
+140,p3f_b1 MAE
+147,p3f_b1 MAE
+149,p3f_headline_scores R_MAE candidate-v3
+150.91,p3f_headline_paired B
+151,p3f_b1 MAE
+153,p3f_headline_scores R_MAE candidate-final
+160,p3f_headline_scores R_MAE B3
+170,p4_new_validation_cities val_rows
+171,p4_new_validation_cities val_rows
+172,p4_new_validation_cities val_rows
+174,p3f_headline_scores R_MAE candidate-v3
+176,p4_new_validation_cities val_rows
+179,p4_new_validation_cities val_rows
+181,p3f_headline_scores R_MAE candidate-final
+187,p3f_headline_scores R_MAE B3
+"19,110",p3f_data_facts R_train_rows
+191,p4_new_validation_cities val_rows
+193,p4_new_validation_cities val_rows
+195,p3f_headline_scores R_MAE candidate-v3
+"2,000",reports/tables/p3i_rpm_equip_band.csv [band_miles]
+2.17,E11 hi
+2.51,g2_flag_counts train_test
+2.57,"reports/tables/p3i_rpm_equip_band.csv {""band_miles"": ""up to 300"", ""equipment"": ""Dry Van""} [median_rpm]"
+2.88,p3f_b2_summary sd x 100
+201,p3f_headline_scores R_MAE candidate-final
+204,p3f_headline_scores R_MAE B3
+"24,023",p3f_data_facts R_train_rows
+"28,806",p3f_data_facts R_train_rows
+3.38,E10 hi
+30,E06a abs
+300,reports/tables/p3i_rpm_equip_band.csv [band_miles]
+"33,718",p3f_data_facts R_train_rows
+"38,477",p3f_data_facts R_train_rows
+4.68,E07 lo
+5.42,E16 lo
+7.36,E16 hi
+"9,429",p3f_data_facts R_test_rows
+"9,523",p3f_data_facts R_test_rows
+"9,671",p3f_data_facts R_test_rows
+"9,695",p3f_data_facts R_test_rows
+"9,696",p3f_data_facts R_test_rows
+"9,732",p3f_data_facts R_test_rows
+9.36,E07 hi
+90,E06a sq
+91,p3f_headline_scores R_MAE candidate-v3
+95,p3f_b1 MAE
+96,p3f_headline_scores R_MAE candidate-final
+96.49,p3f_headline_paired A
+96.78,p3f_headline_paired A
+97.06,p3f_headline_paired A
+97.8,p3i_mi_summary between-date share x 100
+99.11,p3f_headline_paired A

@@ -1,0 +1,2 @@
+n_pairs,n_unique_city_origin,corr_nearest,lo,hi,spearman_nearest,corr_random_known_city,lo_rand,hi_rand,median_km_to_nearest
+120,96,0.8905,0.8406,0.9282,0.8754,-0.0944,-0.2581,0.0617,159.2706

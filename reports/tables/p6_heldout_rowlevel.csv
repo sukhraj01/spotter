@@ -1,0 +1,7 @@
+test,subset,metric,A,B,diff,lo,hi,excludes_zero
+"Sep (fit Jan-Aug: QE months Mar, Jun)",all,MAE,78.0644,89.2408,-11.1764,-17.9842,-5.5529,True
+"Sep (fit Jan-Aug: QE months Mar, Jun)",all,MedAPE,2.7166,3.0859,-0.3694,-0.6544,-0.1713,True
+"Sep (fit Jan-Aug: QE months Mar, Jun)",all,RMSE,168.7279,177.887,-9.1591,-17.8739,-2.8035,True
+Jun (fit Jan-May: QE month Mar only),all,MAE,94.5167,108.9333,-14.4166,-18.0371,-9.6721,True
+Jun (fit Jan-May: QE month Mar only),all,MedAPE,3.1748,3.6956,-0.5207,-0.7917,-0.3016,True
+Jun (fit Jan-May: QE month Mar only),all,RMSE,194.1073,205.9176,-11.8103,-17.497,-3.7931,True

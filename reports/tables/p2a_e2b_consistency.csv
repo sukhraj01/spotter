@@ -1,0 +1,7 @@
+equipment,quarter_end,premium,nonQE_mean_premium,excess,se,z,positive
+Flatbed,Mar,0.1041,0.0691,0.035,0.0037,9.3484,True
+Flatbed,Jun,0.1014,0.0691,0.0323,0.0037,8.7489,True
+Flatbed,Sep,0.0976,0.0691,0.0285,0.0049,5.7608,True
+Reefer,Mar,0.1247,0.1143,0.0104,0.0046,2.2848,True
+Reefer,Jun,0.1317,0.1143,0.0174,0.0042,4.1679,True
+Reefer,Sep,0.1276,0.1143,0.0133,0.0039,3.4363,True

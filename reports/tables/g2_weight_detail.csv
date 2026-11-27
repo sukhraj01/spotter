@@ -1,0 +1,13 @@
+stat,value
+neg & at cap,13.0
+neg & not at cap,279.0
+pos at cap,1191.0
+neg share among at-cap,0.01079734219269103
+min |w| non-missing,5000.0
+p1 |w|,12477.98
+p99 |w|,47500.0
+n |w|>47500,0.0
+"n |w| in [47000,47500)",175.0
+neg & equipment Dry Van share,0.5308219178082192
+neg median |w|,31821.5
+nonneg median w,31493.5

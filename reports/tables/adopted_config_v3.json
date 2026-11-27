@@ -1,0 +1,88 @@
+{
+ "status": "candidate-v3 = the model shipped by this release (git tag candidate-v3; release branch). Full recipe: docs/model_spec.md. candidate-final's config is kept unchanged in adopted_config.json (history); the code of candidate-v3 still reads the 'regions' and 'quarter_end' entries of that file, which are copied below and checked equal by tests/test_p3e.py.",
+ "rolling_result_name": "P3C_K5",
+ "entry_point": "python -m src.p3c_final_v3   (sh scripts/predict.sh)",
+ "composition": "log(prediction) = log(mean over 20 bagged C3b members of exp(member log-prediction)) + K5 correction g(x); then the quarter-end multiplier on December Flatbed/Reefer rows",
+ "base": {
+  "description": "candidate-final structure: ridge (alpha 1) on log rate with distance terms, equipment, weight + flags, day-of-week; shared shrunk city effect (region-mean fallback, k = 6) + shrunk lane effect, lambdas by nested time CV; bag of 20 partitions",
+  "features": {
+   "dow": true,
+   "dist_terms": true,
+   "market_index": "not used (Phase 1)",
+   "evidence": "reports/tables/p1_adopted.json; reports/tables/p2a_e4ab_decision.csv",
+   "spline": null,
+   "reg_equip": false,
+   "dow_equip": false,
+   "w_equip": false,
+   "structure_evidence": "reports/tables/p2c_e7_adopted.json; reports/tables/p2c_e7_decision.csv"
+  },
+  "city": {
+   "choice": "incumbent",
+   "nn_km": null,
+   "base": "shared shrunk city effect (region-mean fallback k=6) + shrunk lane effect, lambda by nested time CV",
+   "evidence": "reports/tables/p2a_e3_decision.csv"
+  },
+  "window": {
+   "choice": "S0 expanding",
+   "evidence": "reports/tables/p1_adopted.json"
+  },
+  "family": {
+   "choice": "log-linear (L2)",
+   "evidence": "reports/phase1_findings.md (P3 LightGBM comparison); reports/tables/p2a_e4ab_decision.csv"
+  },
+  "outlier_treatment_in_candidate_final": {
+   "choice": "T0",
+   "evidence": "reports/tables/p2a_e1a_rule_check.csv; reports/tables/p2a_e1b_decision_rule.csv"
+  }
+ },
+ "sample_weights": {
+  "adopted": "C3b",
+  "c": 1.345,
+  "scale": "1.4826 * MAD about the median",
+  "rule": "w = min(1, 1.345 s / |r - median(r)|), r = first-pass UNWEIGHTED L2 structural residuals of the window; once per window; enters the ridge, city/lane sums, region priors, residual centring and the inner CV",
+  "evidence": "reports/tables/p3b_family_results.csv; reports/tables/p3c_family_vs_final.csv"
+ },
+ "residual_gbm": {
+  "adopted": true,
+  "variant": "K5 (B2h)",
+  "library": "lightgbm 4.7.0",
+  "objective": "huber (alpha in 0.05, 0.1, 0.2 drawn per configuration)",
+  "target": "log rate minus [weighted single-partition structure + 5-fold out-of-fold shrunk city/lane effects]",
+  "oof_folds": "default_rng(42).integers(0, 5, n), rows in load_id order",
+  "configurations": 12,
+  "search_rng": "default_rng([42, origin month, 6])",
+  "early_stopping": "patience 50, max 800 trees, l2 + huber metrics, inner blocks of 28 days, validation rows with rate per mile <= 4",
+  "unweighted": true,
+  "zero_tree_rule": "no correction unless the best configuration beats the zero-correction comparator on the inner blocks",
+  "evidence": "reports/tables/p3c_family_vs_R.csv; reports/tables/p3c_decision.csv; reports/tables/p3c_b_fit_info.csv"
+ },
+ "quarter_end": {
+  "lambda": 0.5,
+  "applies_to": "December rows only, Flatbed and Reefer only, uniform across the month, no ramp; never November, never Dry Van, never the December chart (Dry Van)",
+  "evidence": "reports/tables/p2a_qe_adopted.json"
+ },
+ "december": "day-of-week calendar effect only; level = persistence of the training level; holiday effects cannot be learned from Jan-Oct",
+ "regions": {
+  "choice": "bagged",
+  "ks": [
+   6
+  ],
+  "n_per_k": 20,
+  "n_init": 10,
+  "adopted": "P2C_F2a",
+  "evidence": "reports/tables/p2c_regions_adopted.json; reports/tables/p2c_e6_paired.csv; reports/tables/p2c_e6_spread_comparison.csv"
+ },
+ "level_multiplier": {
+  "policy": 1.0,
+  "note": "MAE-optimal multiplier is above one (reports/tables/p3c_c4_optimal_multiplier.csv); keeping 1.0 is an owner decision"
+ },
+ "determinism": {
+  "threads": "all numerical libraries pinned to 1 before numpy import",
+  "row_order": "training and prediction rows sorted by load_id inside the pipeline",
+  "seeds": "42"
+ },
+ "level_band": {
+  "kind": "symmetric +-1/+-2 x RMS of the six rolling-origin level errors (E1c); 'historical 2-month persistence error, not a forecast interval'",
+  "evidence": "reports/tables/p2c_level_band.json; reports/figures/december_with_band.png"
+ }
+}

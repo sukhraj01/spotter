@@ -1,0 +1,19 @@
+equipment,band_miles,median_distance
+Dry Van,up to 300,211.5
+Dry Van,300-500,407.5
+Dry Van,500-800,652.5
+Dry Van,"800-1,200",980.1500000000001
+Dry Van,"1,200-2,000",1558.8000000000002
+Dry Van,"over 2,000",2317.7
+Flatbed,up to 300,218.14999999999998
+Flatbed,300-500,406.95
+Flatbed,500-800,652.9
+Flatbed,"800-1,200",970.7
+Flatbed,"1,200-2,000",1589.7
+Flatbed,"over 2,000",2310.6499999999996
+Reefer,up to 300,214.45
+Reefer,300-500,407.85
+Reefer,500-800,655.75
+Reefer,"800-1,200",972.8
+Reefer,"1,200-2,000",1567.3000000000002
+Reefer,"over 2,000",2336.45

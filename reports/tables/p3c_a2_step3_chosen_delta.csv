@@ -1,0 +1,17 @@
+implementation,variant,R1_eps,R2_eps,R3_eps,R4_eps,R5_eps,R6_eps
+original,own delta (re-run),1.1,1.35,3.0,2.0,1.35,1.35
+original,own delta (cached P2A_E1a_T2),1.1,1.35,3.0,2.0,1.35,1.35
+original,delta forced eps=1.1,1.1,1.1,1.1,1.1,1.1,1.1
+original,delta forced eps=1.35,1.35,1.35,1.35,1.35,1.35,1.35
+original,delta forced eps=2.0,2.0,2.0,2.0,2.0,2.0,2.0
+original,delta forced eps=3.0,3.0,3.0,3.0,3.0,3.0,3.0
+original code + independent optimiser,own delta,1.1,1.1,3.0,2.0,1.35,1.35
+original code + converged reference optimiser,own delta,1.1,1.1,3.0,2.0,1.35,1.35
+original code + converged reference optimiser,delta forced eps=1.1,1.1,1.1,1.1,1.1,1.1,1.1
+original code + converged reference optimiser,delta forced eps=1.35,1.35,1.35,1.35,1.35,1.35,1.35
+original code + converged reference optimiser,delta forced eps=2.0,2.0,2.0,2.0,2.0,2.0,2.0
+original code + converged reference optimiser,delta forced eps=3.0,3.0,3.0,3.0,3.0,3.0,3.0
+independent,delta forced eps=1.1,1.1,1.1,1.1,1.1,1.1,1.1
+independent,delta forced eps=1.35,1.35,1.35,1.35,1.35,1.35,1.35
+independent,delta forced eps=2.0,2.0,2.0,2.0,2.0,2.0,2.0
+independent,delta forced eps=3.0,3.0,3.0,3.0,3.0,3.0,3.0

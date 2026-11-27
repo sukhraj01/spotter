@@ -1,0 +1,38 @@
+{
+ "rule": "ADOPT F1 if validation-mix paired CI upper bound <= +0.10 MAE; ADOPT F2a/F2b over F1 only if non-inferior to F1 (mix CI upper <= +0.10) AND spread reduction >= 50% vs the candidate; lower pooled MAE if both qualify",
+ "F1": {
+  "mix_diff": -0.0073328792898763595,
+  "mix_hi": -0.0022306708610521754,
+  "adopt": true
+ },
+ "P2C_F2a": {
+  "vs_F1_mix_diff": -0.16449571663143558,
+  "vs_F1_mix_hi": -0.10117841064302446,
+  "non_inferior_to_F1": true,
+  "spread_reduction_pct": 65.1087679044319,
+  "spread_ok": true,
+  "qualifies": true,
+  "vs_candidate_mix_hi": -0.10816736540168392,
+  "pooled_MAE": 140.4004617594515
+ },
+ "P2C_F2b": {
+  "vs_F1_mix_diff": -0.14619750697521283,
+  "vs_F1_mix_hi": -0.10022542304133779,
+  "non_inferior_to_F1": true,
+  "spread_reduction_pct": 62.73127602961826,
+  "spread_ok": true,
+  "qualifies": true,
+  "vs_candidate_mix_hi": -0.10559239478668729,
+  "pooled_MAE": 140.41401477969728
+ },
+ "adopted": "P2C_F2a",
+ "regions_config": {
+  "choice": "bagged",
+  "ks": [
+   6
+  ],
+  "n_per_k": 20,
+  "n_init": 10
+ },
+ "result_name": "P2C_F2a"
+}

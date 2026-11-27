@@ -1,0 +1,147 @@
+
+### g2_flag_counts
+| frame      |   rows |   weight_was_negative |   weight_at_cap |   weight_missing |   market_index_missing |   weight_was_negative_pct |   weight_at_cap_pct |   weight_missing_pct |   market_index_missing_pct |
+|:-----------|-------:|----------------------:|----------------:|-----------------:|-----------------------:|--------------------------:|--------------------:|---------------------:|---------------------------:|
+| train_test |  48000 |                   292 |            1204 |              300 |                    374 |                     0.608 |               2.508 |                0.625 |                      0.779 |
+| validation |  12000 |                   145 |             301 |              165 |                    249 |                     1.208 |               2.508 |                1.375 |                      2.075 |
+
+### g2_weight_detail
+| stat                          |     value |
+|:------------------------------|----------:|
+| neg & at cap                  |    13.000 |
+| neg & not at cap              |   279.000 |
+| pos at cap                    |  1191.000 |
+| neg share among at-cap        |     0.011 |
+| min |w| non-missing           |  5000.000 |
+| p1 |w|                        | 12477.980 |
+| p99 |w|                       | 47500.000 |
+| n |w|>47500                   |     0.000 |
+| n |w| in [47000,47500)        |   175.000 |
+| neg & equipment Dry Van share |     0.531 |
+| neg median |w|                | 31821.500 |
+| nonneg median w               | 31493.500 |
+
+### g2_flag_informativeness
+| flag                 | sample        | controls            |   n_flagged |   coef_log_rpm |   pct_effect |    se |     p | informative   |
+|:---------------------|:--------------|:--------------------|------------:|---------------:|-------------:|------:|------:|:--------------|
+| weight_was_negative  | all rows      | eq x bucket         |         292 |          0.001 |        0.095 | 0.014 | 0.946 | False         |
+| weight_was_negative  | all rows      | eq x bucket + month |         292 |          0.001 |        0.074 | 0.014 | 0.958 | False         |
+| weight_was_negative  | excl outliers | eq x bucket         |         287 |         -0.010 |       -0.975 | 0.011 | 0.369 | False         |
+| weight_was_negative  | excl outliers | eq x bucket + month |         287 |         -0.010 |       -0.993 | 0.011 | 0.357 | False         |
+| weight_at_cap        | all rows      | eq x bucket         |        1204 |          0.039 |        3.965 | 0.005 | 0.000 | True          |
+| weight_at_cap        | all rows      | eq x bucket + month |        1204 |          0.039 |        4.019 | 0.004 | 0.000 | True          |
+| weight_at_cap        | excl outliers | eq x bucket         |        1193 |          0.036 |        3.710 | 0.003 | 0.000 | True          |
+| weight_at_cap        | excl outliers | eq x bucket + month |        1193 |          0.037 |        3.774 | 0.003 | 0.000 | True          |
+| weight_missing       | all rows      | eq x bucket         |         300 |         -0.011 |       -1.075 | 0.008 | 0.175 | False         |
+| weight_missing       | all rows      | eq x bucket + month |         300 |         -0.009 |       -0.919 | 0.008 | 0.240 | False         |
+| weight_missing       | excl outliers | eq x bucket         |         300 |         -0.002 |       -0.206 | 0.008 | 0.795 | False         |
+| weight_missing       | excl outliers | eq x bucket + month |         300 |         -0.000 |       -0.039 | 0.008 | 0.960 | False         |
+| market_index_missing | all rows      | eq x bucket         |         374 |         -0.010 |       -0.988 | 0.009 | 0.247 | False         |
+| market_index_missing | all rows      | eq x bucket + month |         374 |         -0.011 |       -1.090 | 0.008 | 0.191 | False         |
+| market_index_missing | excl outliers | eq x bucket         |         372 |         -0.007 |       -0.681 | 0.008 | 0.367 | False         |
+| market_index_missing | excl outliers | eq x bucket + month |         372 |         -0.008 |       -0.764 | 0.007 | 0.302 | False         |
+
+### g2_flag_outlier_incidence
+| flag                 |   outlier_rate_flagged |   outlier_rate_unflagged |   fisher_p |
+|:---------------------|-----------------------:|-------------------------:|-----------:|
+| weight_was_negative  |                  0.017 |                    0.007 |      0.058 |
+| weight_at_cap        |                  0.009 |                    0.007 |      0.380 |
+| weight_missing       |                  0.000 |                    0.007 |      0.283 |
+| market_index_missing |                  0.005 |                    0.007 |      1.000 |
+
+### g2_flag_rate_by_month_pct
+|   month |   weight_was_negative |   weight_at_cap |   weight_missing |   market_index_missing |
+|--------:|----------------------:|----------------:|-----------------:|-----------------------:|
+|   1.000 |                 0.630 |           2.481 |            0.691 |                  0.732 |
+|   2.000 |                 0.692 |           2.490 |            0.761 |                  0.830 |
+|   3.000 |                 0.794 |           2.720 |            0.715 |                  0.874 |
+|   4.000 |                 0.519 |           2.449 |            0.415 |                  0.643 |
+|   5.000 |                 0.814 |           2.585 |            0.448 |                  0.875 |
+|   6.000 |                 0.627 |           2.258 |            0.669 |                  0.878 |
+|   7.000 |                 0.448 |           2.199 |            0.590 |                  0.733 |
+|   8.000 |                 0.315 |           2.480 |            0.609 |                  0.693 |
+|   9.000 |                 0.557 |           2.677 |            0.707 |                  0.664 |
+|  10.000 |                 0.680 |           2.741 |            0.659 |                  0.865 |
+
+### g2_flag_rate_by_equipment_pct
+| equipment   |   weight_was_negative |   weight_at_cap |   weight_missing |   market_index_missing |
+|:------------|----------------------:|----------------:|-----------------:|-----------------------:|
+| Dry Van     |                 0.570 |           2.673 |            0.643 |                  0.743 |
+| Flatbed     |                 0.800 |           2.376 |            0.628 |                  0.834 |
+| Reefer      |                 0.556 |           2.233 |            0.581 |                  0.822 |
+weight slope per 10k lb on log rpm (excl outliers): 0.03160199081964278 p 0.0
+signed (>0 only) slope: 0.031583202008874364 0.0
+
+### g2_b3_cleaning_ablation
+| fold   | variant                         |     MAE |    RMSE |   MedAPE |   RMSLE |   MAE_excl |   RMSE_excl |   MedAPE_excl |   RMSLE_excl |
+|:-------|:--------------------------------|--------:|--------:|---------:|--------:|-----------:|------------:|--------------:|-------------:|
+| A      | B3 no weight                    | 207.922 | 669.435 |    5.983 |   0.168 |    165.049 |     261.358 |         5.944 |        0.128 |
+| A      | B3 raw signed weight (neg kept) | 204.452 | 668.178 |    5.908 |   0.167 |    161.481 |     255.053 |         5.879 |        0.126 |
+| A      | B3 weight_abs                   | 203.888 | 667.290 |    5.940 |   0.166 |    160.926 |     252.944 |         5.915 |        0.125 |
+| A      | B3 weight_abs + flags           | 203.815 | 667.261 |    5.934 |   0.166 |    160.848 |     252.785 |         5.911 |        0.125 |
+| B      | B3 no weight                    | 134.999 | 631.872 |    3.222 |   0.156 |     93.496 |     193.018 |         3.191 |        0.116 |
+| B      | B3 raw signed weight (neg kept) | 123.552 | 628.473 |    2.782 |   0.154 |     81.993 |     183.855 |         2.760 |        0.114 |
+| B      | B3 weight_abs                   | 122.128 | 627.867 |    2.762 |   0.154 |     80.550 |     181.969 |         2.744 |        0.113 |
+| B      | B3 weight_abs + flags           | 121.894 | 627.758 |    2.743 |   0.154 |     80.318 |     181.753 |         2.719 |        0.113 |
+| C      | B3 no weight                    | 134.716 | 639.839 |    3.113 |   0.164 |     90.000 |     191.058 |         3.091 |        0.121 |
+| C      | B3 raw signed weight (neg kept) | 121.302 | 636.984 |    2.556 |   0.163 |     76.484 |     181.581 |         2.539 |        0.119 |
+| C      | B3 weight_abs                   | 119.095 | 636.082 |    2.511 |   0.162 |     74.270 |     178.025 |         2.488 |        0.118 |
+| C      | B3 weight_abs + flags           | 118.892 | 635.991 |    2.489 |   0.162 |     74.068 |     177.987 |         2.469 |        0.118 |
+
+### g2_b3_cleaning_ablation_mean
+| variant                         |     MAE |    RMSE |   RMSLE |   MAE_excl |   RMSLE_excl |
+|:--------------------------------|--------:|--------:|--------:|-----------:|-------------:|
+| B3 no weight                    | 159.212 | 647.049 |   0.163 |    116.182 |        0.121 |
+| B3 raw signed weight (neg kept) | 149.769 | 644.545 |   0.161 |    106.653 |        0.119 |
+| B3 weight_abs                   | 148.370 | 643.747 |   0.161 |    105.249 |        0.119 |
+| B3 weight_abs + flags           | 148.200 | 643.670 |   0.161 |    105.078 |        0.119 |
+
+### g2_b3_resid_by_flag_excl_outliers
+| fold   | flag                |   value |    n |   mean_log_resid |     mae |
+|:-------|:--------------------|--------:|-----:|-----------------:|--------:|
+| A      | weight_at_cap       |       0 | 9399 |            0.052 | 161.620 |
+| A      | weight_at_cap       |       1 |  233 |            0.033 | 132.894 |
+| A      | weight_was_negative |       0 | 9564 |            0.052 | 160.706 |
+| A      | weight_was_negative |       1 |   68 |            0.019 | 191.862 |
+| A      | weight_missing      |       0 | 9578 |            0.051 | 160.727 |
+| A      | weight_missing      |       1 |   54 |            0.032 | 196.201 |
+| B      | weight_at_cap       |       0 | 9377 |            0.000 |  80.439 |
+| B      | weight_at_cap       |       1 |  225 |           -0.022 |  85.209 |
+| B      | weight_was_negative |       0 | 9565 |           -0.000 |  80.633 |
+| B      | weight_was_negative |       1 |   37 |            0.008 |  59.298 |
+| B      | weight_missing      |       0 | 9544 |           -0.000 |  80.283 |
+| B      | weight_missing      |       1 |   58 |           -0.012 | 124.537 |
+| C      | weight_at_cap       |       0 | 9196 |           -0.001 |  74.708 |
+| C      | weight_at_cap       |       1 |  254 |           -0.011 |  58.393 |
+| C      | weight_was_negative |       0 | 9392 |           -0.001 |  74.261 |
+| C      | weight_was_negative |       1 |   58 |           -0.016 |  75.689 |
+| C      | weight_missing      |       0 | 9385 |           -0.001 |  74.207 |
+| C      | weight_missing      |       1 |   65 |            0.012 |  83.274 |
+
+### g2_cap_flag_conditional_on_weight
+| model                               |   cap_pct_effect |     p |   wk_slope |
+|:------------------------------------|-----------------:|------:|-----------:|
+| cap flag, no weight control         |            3.709 | 0.000 |    nan     |
+| cap flag + weight_abs (linear)      |           -1.743 | 0.000 |      0.033 |
+| cap flag + weight_abs (linear+quad) |           -1.556 | 0.000 |      0.037 |
+
+### g2_resid_by_weight_bin
+| wbin           |   count |   mean |
+|:---------------|--------:|-------:|
+| (0, 15000]     |    1025 | -0.052 |
+| (15000, 20000] |    2722 | -0.039 |
+| (20000, 25000] |    6433 | -0.035 |
+| (25000, 30000] |   10128 | -0.016 |
+| (30000, 35000] |   11149 |  0.009 |
+| (35000, 40000] |    8844 |  0.024 |
+| (40000, 45000] |    4713 |  0.031 |
+| (45000, 47499] |    1153 |  0.034 |
+| (47499, 47500] |    1193 |  0.035 |
+
+### g2_flag_rate_train_vs_val
+| flag                 |   train_pct |   val_pct |     p |
+|:---------------------|------------:|----------:|------:|
+| weight_was_negative  |       0.608 |     1.208 | 0.000 |
+| weight_at_cap        |       2.508 |     2.508 | 1.000 |
+| weight_missing       |       0.625 |     1.375 | 0.000 |
+| market_index_missing |       0.779 |     2.075 | 0.000 |

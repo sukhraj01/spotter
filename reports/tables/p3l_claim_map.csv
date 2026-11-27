@@ -1,0 +1,66 @@
+page,text,refs,has_number
+1,"I predicted posted_rate for 12,000 loads dated 2025-11-01 to 2025-12-31 from 48,000 labelled loads. No validation labels exist, so I built a time-forward validation with cities withheld. Candidate-v3 has a validation-mix MAE of $97.06 against $117.65 for the baseline B3 (paired difference -20.59 [-22.06, -19.01], 95% week-block bootstrap), and it is better at all six rolling origins.",b2;b5,True
+1,"97.06 vs 117.65; -20.59 [-22.06, -19.01] paired difference, 95% week-block bootstrap; origins R1-R6: better at every one (differences -22.63 to -9.09)",b5,True
+1,"Forward MAE at each rolling origin, on identical test rows: candidate-v3 (lower is better) is below B3 every time, and the gap is largest where prices were still moving.",E15;b5,True
+1,The main body is the story; the appendix is the evidence. Every section ends with links to its proof panels.,,False
+2,"The validation file is the future. It runs from 2025-11-01 to 2025-12-31, after every training row, and has no labels, so a random split would not measure the task.",b3,True
+2,"Unseen cities. 12.1% of the validation rows touch 8 cities that never appear in training, so the model must price a city it has not seen.",E08;b2,True
+2,"A few labels dominate squared error. The 340 outlier rows carry about 90% of the squared error, so I score by absolute error and guard the rest.",E06a,True
+2,"I worked in this order, and the report follows it. Each step ends with a decision that the next step uses.",,False
+3,"Question. What do the raw loads say about price, and which of it should the model use?",,False
+3,"What I did. I summarised rate per mile by distance and equipment, fitted a weekly effect inside calendar weeks, and compared market_index across dates and files. Each panel has a proof panel in the appendix.",D1;D2;D3,False
+3,"Longer hauls cost less per mile (Dry Van $2.57 for up to 300 miles, $1.84 for over 2,000 miles), and Flatbed and Reefer cost 8% and 13% more at equal distance and weight.",D1,True
+3,"City and lane effects are the biggest lever: removing them costs 12.39 [10.79, 13.73] dollars of MAE, although each city's own effect is small and shrinking barely moves it, while lane effects shrink a lot.",E07,True
+3,"market_index is a date signal, so it is not used: the slow version made late forecasts worse (+33.51 [12.00, 52.71] dollars of MAE at R4-R6).",D3;E01,True
+3,"The rate has a weekly cycle of about 2 percent (lowest Monday and Sunday); market_index swings far more, so day-of-week stays in the model.",D2,True
+4,"What I found. City and lane effects are the largest single lever (12.39 [10.79, 13.73] MAE if removed), the weekly cycle is real but small, and market_index carries a date signal, not a load signal.",E07;D2;D3,True
+4,"So what. I model log rate on distance, equipment, weight and weekday, keep city and lane effects, and leave market_index and quote_signal out.",,False
+4,Question. Which problems in the labels and features could mislead the model or the validation?,,False
+4,"What I did. I counted outliers, odd weights and unseen cities in both files, and tested whether each problem is predictable or informative. The three figures show what I did about each.",b2,False
+4,"Outliers. I kept the 340 outlier loads (0.71% of rows, about 90% of the squared error; no feature predicts them, AUC 0.50) and down-weighted them, because dropping them costs MAE and down-weighting saves it.",E06a;E06b;E06c,True
+5,"Weights. They get absolute value, three flags and a median fill; the validation file is dirtier (1.21% negative weights against 0.61%), so the model sees the flags and nothing is imputed from labels.",b2,True
+5,"Unseen cities. An unseen city gets its region's average effect, and a city holdout (4 cities, 10 repeats) is part of the validation, because 8 cities in 12.06% of validation rows never appear in training.",E08;b2,True
+5,"What I found. The validation file is dirtier than training, and the label outliers carry 90% of the squared error without being predictable. The flags for negative, missing and market-index-missing values carry no price information (p from 0.17 to 0.96).",b2;E06a,True
+5,"So what. I clean both files the same way, keep the flags as inputs, down-weight the outliers, and score by absolute error.",,False
+6,"Question. How do I measure a model for a future it has never seen, partly in cities it has never seen?",,False
+6,"Purpose. The validation file is the future of the training series, partly in unseen cities. So the ruler has to be time-forward, with cities withheld, and paired by week.",b3,False
+6,"Six expanding training windows, each tested on the next two months, then the real task: train on all labelled rows, predict November and December.",b3,False
+6,"Rolling origins. I train on every row before an origin and test on the next two months, six times (R1-R6, origins 2025-04-01 to 2025-09-01); everything tuned is tuned inside the training window.",b3,True
+6,"Scopes. Common is R4-R6, where every strategy is feasible (28,623 test rows); pooled is R1-R6 (57,746 rows).",b3,True
+6,"City holdout. At R4-R6 I withhold 4 cities, 10 times over, and score the rows that touch them.",b3,True
+6,"The 88/12 mix. Seen-city and new-city rows are weighted 0.8794 and 0.1206, like the validation file; this mix is the primary score.",b3,True
+6,"Metric policy. MAE is primary because outlier labels dominate squared error; MedAPE and RMSE are guards, so no candidate may buy MAE with a worse MedAPE or a significantly worse RMSE.",E06a;b3,False
+6,Paired week-block bootstrap. Both models see the same resampled weeks; 1000 resamples give 95% percentile intervals.,b3,True
+6,"A random split flatters the model by -23.58 [-32.79, -14.64] dollars over R1-R6, almost all at the early origins; at R4-R6 the gap is only -1.15.",E13;b3,True
+7,"What was fixed before test scoring, and what was not. Phases 1-2C were exploratory: I wrote adoption rules down, but the experiments were not pre-registered. Phases 3B (a family of 22 challengers) and 3C (a family of 4 combinations) were pre-registered, with Holm-adjusted p-values. I chose the structure while looking at the same six origins, so R1-R6 is development evidence, and no validation label exists.",b3;E14,True
+7,So what. I trust time-forward numbers with their intervals and treat any random-split number as optimistic.,,False
+7,"Question. Which parts does the model need, and what is each one worth?",,False
+7,"Log rate. Prices move in percentages, so the model predicts the log of the rate.",b4,False
+7,"Ridge. A ridge regression on log distance, equipment, weight, three weight flags and weekday gives the base price.",b4,False
+7,"City and lane effects. Each effect is shrunk toward its region, because a lane has a median of only 10 loads; an unseen city gets its region's mean.",E07,True
+7,Outlier weights. Huber-style weights down-weight outlier rows in every fit and never drop them.,E06c,False
+7,"Boosted residual layer. A LightGBM layer learns only what is left, from out-of-fold residuals, so no label feeds its own correction.",E16;E21,False
+7,Quarter-end term. A half-strength premium for December Flatbed and Reefer loads; it is post-hoc and marked so.,E18,False
+7,December level. The chart level is the training level (persistence) plus the weekday cycle.,E19,False
+8,"City and lane effects are worth the most; the boosted layer helps a little, and boosted trees alone are worse than the structure. Parts are not additive and were measured at different phases; the quarter-end term is post-hoc.",E07;E16;E18;b4,False
+8,"What I found. Removing city and lane effects costs +12.39 [10.79, 13.73] dollars of MAE, far more than any other part; the boosted layer adds a little (-1.71 [-1.95, -1.42] on top of the weighted base).",E07;E21,True
+8,"So what. The shipped model is the simple structure plus two small, tested layers, and the one post-hoc term is flagged as such.",,False
+9,"Question. How much better is candidate-v3 than the baseline, and where is it weakest?",b5,True
+9,"Candidate-v3 beats B3 on all five scopes, with every interval excluding zero; RMSE and R-squared move little because the outlier rows dominate squared error.",b6;b5,True
+9,"RMSE and R-squared barely separate the models (validation-mix R-squared 0.829 against 0.826), because the 0.7% of rows with rate per mile above 4 carry 93.0% of the squared error. MAE, MedAPE and MAE without the outlier rows all favour candidate-v3, with intervals that exclude zero.",b6,True
+9,"The model beats B3 in every one of the 15 slices; the full table, with month slices, is in [Appendix B7, p.16] . Long hauls have the largest dollar errors ($164.41 over 2,000 miles against $22.91 up to 300), but relative to the mean rate the error is 3.5% to 4.8% in every band. New-city rows have a slightly larger error ($99.11 against $96.78 for seen cities) and a smaller gain, so the model still works on cities it has not seen.",b7;E23,True
+9,"So what. The improvement is broad, not driven by one slice.",,False
+10,"Question. What does the model predict for the fixed December lane, and how far can I trust the level?",,False
+10,"The exact chart from score.py: Lexington to Fort Wayne, 360 mi, Dry Van, 32,000 lb; predicted rates run from $818.03 to $835.74, a weekly cycle of about $18.",b9,True
+10,"What it is. The chart is the one the provided score.py draws from the 31 fixed input rows. I fit the shipped model once on all 48,000 labelled rows and predict those rows through the same code path as the validation rows.",b9,True
+10,"The assumption. The December level is the training level at the end of 2025-10-31 (persistence), plus the weekday cycle, with no holiday effect. Holiday effects cannot be learned from January to October data.",b9;E19,True
+10,"The band. Past two-month persistence errors had an RMS of 2.99%, about $25 on this line. That is a historical error, not a forecast interval, and no label after 2025-10-31 exists to check the level.",E19;E20,True
+10,So what. The weekly shape is well supported; the absolute level is the model's largest unvalidated risk (section 8).,E19,True
+11,"The November-December level is unvalidated. No labels exist after 2025-10-31, and past two-month persistence errors had an RMS of 2.99%. Candidate-v3 still beats B3 at every imposed level shift from -5% to +5%, but nothing checks the real level.",E19;E20,True
+11,"The quarter-end term is post-hoc. I picked the three quarter-ends after looking at the data (p = 0.0083 unadjusted, 0.166 adjusted for the selection). So I apply it at half strength, to 2,664 validation rows.",E18,True
+11,"K5's gain depends on one design choice. With the weighted residual centring the code uses, K5 changes MAE by -1.71; with unweighted centring the change is -0.42, which is below the margin I set in advance.",E21,True
+11,"R1-R6 are development folds. I chose the structure while looking at the same six origins and screened many challengers, so selection effects remain. A winner's-curse check exists, but R1-R6 is not a held-out test.",b3,True
+11,"The blind rebuild covered part of the model. I rebuilt candidate-final and C3b blind from the written specification, checked with leakage canaries and deliberately injected bugs; both matched exactly, and K5 matched within tolerance (largest difference $24.13). The bootstrap and Holm adjudication, the new-city holdout, the R1-R3 check and the scale sweep were not re-run.",E22,True
+11,"The hidden metric is unknown. I optimise MAE and guard MedAPE and RMSE, but RMSE is dominated by the outlier rows and differs little between models.",b10,False
+0,"9. Reproduction sh scripts/setup_data.sh &lt;dir&gt; &amp;&amp; sh scripts/predict.sh &amp;&amp; sh scripts/verify_outputs.sh python3 -m venv .venv &amp;&amp; .venv/bin/pip install -r requirements.txt tested: Python 3.14; 3.9, 3.10, 3.11 with requirements-compat.txt; max diff $0.00 sha256 21d73cd99656aa9b8741a701f8e204896f01719862a831cec787961fd59d0873",b11,True
+11,"The full notes, with the code map in prose, are in [Appendix B11, p.18] . Outputs are deterministic and byte-identical across the recorded comparisons.",b11,True

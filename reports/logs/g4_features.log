@@ -1,0 +1,72 @@
+outlier ratio: KS vs U(min,max): KstestResult(statistic=np.float64(0.156505961724605), pvalue=np.float64(9.69775168974068e-08), statistic_location=np.float64(3.557852394238263), statistic_sign=np.int8(1))
+MI total var 0.02825  within-date 0.00062 (2.2%)  between-date 0.02763 (97.8%)
+within-date std (pooled) 0.0249; daily mean std 0.1665; mean daily-std 0.0249
+sd of day-to-day diff of daily mean: 0.0636 ; implied pure sampling noise sd(diff)=0.0028
+lag1 autocorr daily mean: 0.9272386584496524  lag7: 0.9689907020288877
+
+### g4_monthly_mi_vs_rate
+|   month |   mi_mean |   rpm_median |   rpm_median_excl |   rate_median |        n |   b1_resid_mean_excl |
+|--------:|----------:|-------------:|------------------:|--------------:|---------:|---------------------:|
+|   1.000 |     0.927 |        2.029 |             2.027 |      1915.200 | 4918.000 |               -0.065 |
+|   2.000 |     0.996 |        2.061 |             2.059 |      1994.250 | 4337.000 |               -0.048 |
+|   3.000 |     1.073 |        2.139 |             2.138 |      2022.920 | 5036.000 |               -0.014 |
+|   4.000 |     1.208 |        2.147 |             2.145 |      2044.240 | 4819.000 |               -0.009 |
+|   5.000 |     1.301 |        2.190 |             2.188 |      2065.510 | 4913.000 |                0.014 |
+|   6.000 |     1.280 |        2.248 |             2.245 |      2120.220 | 4783.000 |                0.041 |
+|   7.000 |     1.201 |        2.187 |             2.185 |      2059.145 | 4912.000 |                0.011 |
+|   8.000 |     0.981 |        2.121 |             2.119 |      2015.730 | 4759.000 |               -0.021 |
+|   9.000 |     0.893 |        2.160 |             2.157 |      2057.130 | 4670.000 |               -0.002 |
+|  10.000 |     0.958 |        2.164 |             2.161 |      2035.900 | 4853.000 |               -0.003 |
+monthly corr MI vs median rpm_excl: 0.6696772984668617  vs B1 resid: 0.6843437138049439
+daily corr MI vs mean B1 resid: PearsonRResult(statistic=np.float64(0.6699530422604434), pvalue=np.float64(5.848905959574675e-41)) spearman SignificanceResult(statistic=np.float64(0.6640890491119862), pvalue=np.float64(4.955275805006866e-40))
+row-level corr(MI, res): PearsonRResult(statistic=np.float64(0.1801998704453454), pvalue=np.float64(0.0))
+within-date corr(MI demeaned, res demeaned): PearsonRResult(statistic=np.float64(0.02317338892283235), pvalue=np.float64(4.6605931036977887e-07))
+res ~ MI: slope 0.1309 (se 0.0033), R2 0.0325
+lrpm ~ cell + log MI: elasticity 0.139 R2 0.451
+MI by equipment: {'Dry Van': 1.0838, 'Flatbed': 1.0827, 'Reefer': 1.0832}
+within-date: share of MI variance explained by equipment/distance bucket: 0.00019605204495942719
+MI-missing date clustering chi2 310.0 df 303 p=0.379
+days with ALL MI missing: 0 ; max missing in a day 5
+MI missing vs weight_missing overlap: {0: {0: 47327, 1: 373}, 1: {0: 299, 1: 1}}
+MI missing by month: {1: 0.73, 2: 0.83, 3: 0.87, 4: 0.64, 5: 0.88, 6: 0.88, 7: 0.73, 8: 0.69, 9: 0.66, 10: 0.87}
+train dates with zero non-missing MI: 0 of 304
+
+### g4_mi_monthly_describe
+|   month |    count |   mean |   std |   min |   25% |   50% |   75% |   max |
+|--------:|---------:|-------:|------:|------:|------:|------:|------:|------:|
+|   1.000 | 4882.000 |  0.927 | 0.078 | 0.733 | 0.860 | 0.933 | 0.991 | 1.115 |
+|   2.000 | 4301.000 |  0.996 | 0.083 | 0.802 | 0.924 | 0.993 | 1.068 | 1.188 |
+|   3.000 | 4992.000 |  1.073 | 0.080 | 0.852 | 1.008 | 1.065 | 1.141 | 1.270 |
+|   4.000 | 4788.000 |  1.208 | 0.100 | 0.949 | 1.131 | 1.207 | 1.282 | 1.438 |
+|   5.000 | 4870.000 |  1.301 | 0.074 | 1.126 | 1.237 | 1.304 | 1.364 | 1.468 |
+|   6.000 | 4741.000 |  1.280 | 0.076 | 1.085 | 1.214 | 1.275 | 1.348 | 1.461 |
+|   7.000 | 4876.000 |  1.201 | 0.116 | 0.877 | 1.129 | 1.212 | 1.300 | 1.416 |
+|   8.000 | 4726.000 |  0.981 | 0.078 | 0.763 | 0.918 | 0.982 | 1.048 | 1.178 |
+|   9.000 | 4639.000 |  0.893 | 0.080 | 0.676 | 0.828 | 0.888 | 0.961 | 1.091 |
+|  10.000 | 4811.000 |  0.958 | 0.071 | 0.787 | 0.899 | 0.958 | 1.019 | 1.141 |
+
+### g4_qs_by_equipment
+| equipment   |     count |   mean |   std |   min |   25% |   50% |   75% |   max |
+|:------------|----------:|-------:|------:|------:|------:|------:|------:|------:|
+| Dry Van     | 27202.000 |  2.047 | 0.233 | 0.941 | 1.901 | 2.047 | 2.192 | 3.212 |
+| Flatbed     |  8753.000 |  2.080 | 0.315 | 0.782 | 1.902 | 2.065 | 2.243 | 3.450 |
+| Reefer      | 12045.000 |  2.084 | 0.377 | 0.692 | 1.853 | 2.078 | 2.311 | 3.610 |
+QS corr with res (excl out): overall PearsonRResult(statistic=np.float64(0.034858335359344655), pvalue=np.float64(2.6968573223742273e-14)) spearman SignificanceResult(statistic=np.float64(0.0598035862209675), pvalue=np.float64(5.071333920127436e-39))
+QS corr with res (all rows): PearsonRResult(statistic=np.float64(0.026332916283662553), pvalue=np.float64(7.922302744267807e-09))
+within-lane corr(QS, res): PearsonRResult(statistic=np.float64(0.028515726270537164), pvalue=np.float64(4.772150571936339e-10))
+between-lane corr(mean QS, mean lrpm) n=2239: PearsonRResult(statistic=np.float64(0.2665195938504542), pvalue=np.float64(1.016972861987893e-37))  vs mean res: PearsonRResult(statistic=np.float64(0.07629531400281589), pvalue=np.float64(0.0003022094212908775))
+corr(QS, MI) PearsonRResult(statistic=np.float64(-0.06740319086245693), pvalue=np.float64(9.506553957710592e-49))
+corr(QS, log distance) PearsonRResult(statistic=np.float64(-0.06417992980565898), pvalue=np.float64(1.0911490726521041e-44))
+corr(QS, lrpm raw) PearsonRResult(statistic=np.float64(0.08154510780549894), pvalue=np.float64(4.02582228112638e-71))  corr(QS, log rate) PearsonRResult(statistic=np.float64(-0.052010683947097076), pvalue=np.float64(6.469694548675572e-30))  corr(QS,rate) PearsonRResult(statistic=np.float64(-0.04175256760649293), pvalue=np.float64(7.595281029658383e-20))
+corr(QS, rpm) among outliers PearsonRResult(statistic=np.float64(0.03231908340263577), pvalue=np.float64(0.552582363304276))
+QS mean outlier vs not: 2.064327764705882 2.0624545728073858 MannwhitneyuResult(statistic=np.float64(8009506.0), pvalue=np.float64(0.7157973561879272))
+QS monthly mean: {1: 2.068, 2: 2.097, 3: 2.18, 4: 1.963, 5: 1.913, 6: 2.296, 7: 1.923, 8: 2.052, 9: 2.2, 10: 1.943}
+QS between-date var share 19.7%
+corr(daily mean QS, daily mean MI): PearsonRResult(statistic=np.float64(-0.1591901652098068), pvalue=np.float64(0.005404129725607755))
+corr(daily mean QS, daily mean res): PearsonRResult(statistic=np.float64(0.09953600424973744), pvalue=np.float64(0.08316231953561933))
+QS/MI ratio mean 1.953 sd 0.421; corr(QS,MI) row
+res ~ QS R2 0.0012 {'Intercept': -0.0395, 'quote_signal': 0.0146} {'Intercept': 0.0, 'quote_signal': 0.0}
+res ~ QS + MI R2 0.0349 {'Intercept': -0.195, 'quote_signal': 0.0198, 'market_index': 0.1336} {'Intercept': 0.0, 'quote_signal': 0.0, 'market_index': 0.0}
+res ~ QS + MI + log dist + weight R2 0.0775 {'Intercept': -0.2662, 'quote_signal': 0.0187, 'market_index': 0.133, 'np.log(distance)': -0.0036, 'weight_abs': 0.0} {'Intercept': 0.0, 'quote_signal': 0.0, 'market_index': 0.0, 'np.log(distance)': 0.0, 'weight_abs': 0.0}
+QS R2 explained by equipment: 0.0034988147346233234  by lane (adj): 0.0056676236040487105  by month: 0.18310353793124878
+QS skew 0.172 kurt 1.669; q: {0.001: 0.95, 0.01: 1.305, 0.5: 2.056, 0.99: 2.884, 0.999: 3.245}

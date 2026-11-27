@@ -1,0 +1,11 @@
+[P3B_GBM] 507s, 36 fits
+  B1: common MAE 105.01 mix 105.48 new 107.45 pooled 141.86
+  B1c: common MAE 104.80 mix 105.30 new 107.18 pooled 141.63
+  B2: common MAE 98.92 mix 99.49 new 101.71 pooled 137.82
+  B3: common MAE 98.92 mix 99.53 new 101.99 pooled 137.82
+  B4d: common MAE 99.05 mix 99.62 new 101.84 pooled 136.80
+  B6: common MAE 105.47 mix 105.91 new 107.73 pooled 141.85
+  T_B1_80_20: common MAE 100.82 mix 101.25 new 102.76 pooled 139.74
+  T_B1_50_50: common MAE 100.97 mix 101.45 new 103.43 pooled 139.65
+  T_B2_80_20: common MAE 100.80 mix 101.24 new 102.61 pooled 139.69
+  T_B2_50_50: common MAE 99.75 mix 100.26 new 102.08 pooled 138.80

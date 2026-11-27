@@ -1,0 +1,16 @@
+key,value,note
+n_rows,47660,training rows with rate per mile <= 4 (label outliers excluded)
+r2_linear,0.9676859326389995,log rate ~ log distance + equipment + weight
+r2_quadratic,0.9677860736352254,same plus squared log distance
+elasticity_linear,0.8722222310598213,"coefficient of log distance, linear model"
+b_ld2,0.009365897059690022,coefficient of squared (centred) log distance
+t_ld2,11.151867714294081,HC1 t statistic of the squared term
+slope_p05,0.8511089707730879,local slope of log rate on log distance at the 5th percentile distance
+slope_p50,0.8772231050071319,same at the median distance
+slope_p95,0.8957493725827568,same at the 95th percentile distance
+dist_p05,236.49500000000003,"5th percentile distance, miles"
+dist_p95,2563.3299999999977,"95th percentile distance, miles"
+flatbed_pct,8.194520744698552,"Flatbed premium over Dry Van at equal distance and weight, percent"
+reefer_pct,12.595252819216807,"Reefer premium over Dry Van, percent"
+weight_pct_per_10k,3.2091863443630686,"rate change per 10,000 lb of weight, percent"
+dryvan_rpm_short_over_long,1.3938977746948278,"Dry Van median rate per mile, up to 300 miles divided by over 2,000 miles"

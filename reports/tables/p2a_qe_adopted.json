@@ -1,0 +1,24 @@
+{
+ "adopt": true,
+ "applies_to": "December rows only, Flatbed and Reefer only, uniform across the month, no ramp; never November, never Dry Van, never the December chart (Dry Van)",
+ "premium_flatbed": 0.03194971314306107,
+ "premium_reefer": 0.01372823796173274,
+ "conditions": {
+  "permutation_p_le_0_05": true,
+  "p_value": 0.008333333333333333,
+  "same_sign_all_equipment_and_quarter_ends": true,
+  "loo_lambda_0_5_pooled_MAE_ci_excludes_zero_and_improves": true,
+  "loo_pooled_mae_diff_lam0_5": [
+   -8.031723933237373,
+   -10.18862598406536,
+   -5.447934971882709
+  ],
+  "loo_minimizer_among_0_25_0_5": 0.5
+ },
+ "evidence": [
+  "reports/tables/p2a_e2a_permutation.csv",
+  "reports/tables/p2a_e2b_consistency.csv",
+  "reports/tables/p2a_e2c_loo_paired.csv"
+ ],
+ "lambda": 0.5
+}

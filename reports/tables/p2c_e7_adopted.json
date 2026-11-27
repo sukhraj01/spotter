@@ -1,0 +1,22 @@
+{
+ "rule": "98.75% paired CI (Bonferroni 0.05/4): pooled AND common MAE CI in favour; >=4/6 origins; new-city CI upper <= 0; RMSE CI not above zero (pooled and common); S1: 500-1200 mi MAE <= incumbent without distance terms",
+ "regions": {
+  "choice": "bagged",
+  "ks": [
+   6
+  ],
+  "n_per_k": 20,
+  "n_init": 10
+ },
+ "per_family": {
+  "S1a": false,
+  "S1b": false,
+  "S2": false,
+  "S3": false,
+  "S4": false
+ },
+ "adopted_families": [],
+ "combination": null,
+ "final_note": "no family adopted: current candidate unchanged",
+ "final_feature_overrides": null
+}

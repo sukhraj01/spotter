@@ -1,0 +1,8 @@
+validation: n=12000 mean 2360.6; december min 818.03 max 835.74; K5 trees 243
+Validated 12,000 final predictions.
+Validated 31 fixed December predictions.
+Created chart: outputs/candidate_v3/scorer_results/candidate_december.png
+Final validation metrics are calculated by Spotter after submission.
+ 
+candidate-v3 runtime 26.2s
+p3c_predict.sh runtime: 27 s

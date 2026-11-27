@@ -1,0 +1,7 @@
+{
+ "J": false,
+ "N": false,
+ "N_threshold_km": 150.0,
+ "decision": "keep incumbent city features",
+ "evidence": "reports/tables/p2a_e3_decision.csv"
+}

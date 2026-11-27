@@ -1,0 +1,4 @@
+candidate,pooled_diff,pooled_hi,common_diff,common_hi,worst_origin,worst_origin_diff,R4_absbias_excess_pp,R5_absbias_excess_pp,pooled_MAE,cond1_point_better_pooled_and_common,cond2_CI_hi_le_1,cond3_no_origin_worse_than_3,cond4_R4R5_bias_excess_le_0.3pp,ADOPT
+C1,9.493,11.144,6.418,8.332,R1,13.494,0.693,-0.819,151.289,False,False,False,False,False
+C2,-0.165,4.754,6.384,13.174,R5,13.14,1.135,0.882,141.631,False,False,False,False,False
+C3,-7.829,-0.508,4.988,12.963,R5,14.653,2.129,1.814,133.967,False,False,False,False,False

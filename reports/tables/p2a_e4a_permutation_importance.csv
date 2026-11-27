@@ -1,0 +1,13 @@
+feature,dMAE_all,dMAE_clean
+logd,0.3393,0.3398
+lane,0.1869,0.1756
+weight_abs,0.0558,0.0549
+city_d,0.0074,0.0075
+reg_o,0.0051,0.0052
+reg_d,0.0014,0.0014
+weight_at_cap,0.0,0.0
+weight_missing,0.0,0.0
+weight_was_negative,0.0,0.0
+city_o,-0.0004,-0.0001
+equip,-0.008,-0.0084
+dow,-0.0145,-0.0147

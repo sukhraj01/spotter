@@ -1,0 +1,5 @@
+entry,wall_seconds,user_seconds,sys_seconds,peak_rss_mb,note
+scripts/p3c_predict.sh (candidate-v3 fast path),29.0,26.4,1.4,336.7,"single-threaded, 20 bagged partitions + weights + GBM correction; includes score.py; pipeline-internal runtime 27.3 s"
+scripts/p3c_run_all.sh (Phase 3C pipeline from the Phase 0-3B caches),1085.8,4166.3,486.5,402.7,"Parts A-D incl. the harness re-run of the shipped model, 54+ tests; reads reports/cache"
+"scripts/run_all.sh (original Phases 0-2C full reproduction, fresh clone + fresh venv)",4847.1,16576.0,4116.2,4510.3,run on the phase3c clone; regenerates candidate-final's outputs (byte-identical to the frozen ones) and runs pytest
+"scripts/predict.sh (candidate-final fast path, fresh clone)",16.0,,,,final_model internal runtime 14.3 s

@@ -1,0 +1,7 @@
+label,install_file,python,numpy,pandas,scipy,scikit_learn,lightgbm,statsmodels,matplotlib,catboost,predict_seconds,val_rows,val_max_abs_diff,val_mean_abs_diff,val_rows_over_0.01,val_rows_over_1,val_bytes_identical,dec_rows,dec_max_abs_diff,dec_mean_abs_diff,dec_rows_over_0.01,dec_rows_over_1,dec_bytes_identical,png_sha256_equals_recorded
+"tested stack: Python 3.14.0, requirements.txt (fresh clone, cold)",requirements.txt,3.14.0,2.5.5,2.3.3,1.18.1,1.9.1,4.7.0,0.15.0,3.11.2,not-installed,63,12000,0.000000,0.00000000,0,0,True,31,0.000000,0.00000000,0,0,True,True
+"Python 3.11, newest allowed versions",requirements-compat.txt,3.11.14,2.4.6,2.3.3,1.17.1,1.9.1,4.7.0,0.15.0,3.11.2,1.2.10,55,12000,0.000000,0.00000000,0,0,True,31,0.000000,0.00000000,0,0,True,True
+"Python 3.11, oldest allowed versions",requirements-compat.txt lower bounds,3.11.14,1.26.0,2.0.0,1.11.0,1.3.0,4.4.0,0.14.0,3.8.0,1.2,78,12000,0.000000,0.00000000,0,0,True,31,0.000000,0.00000000,0,0,True,False
+"Python 3.10, newest allowed versions",requirements-compat.txt,3.10.22,2.2.6,2.3.3,1.15.3,1.7.2,4.7.0,0.15.0,3.10.9,1.2.10,72,12000,0.000000,0.00000000,0,0,True,31,0.000000,0.00000000,0,0,True,False
+"Python 3.9, newest allowed versions",requirements-compat.txt,3.9.25,2.0.2,2.3.3,1.13.1,1.6.1,4.6.0,0.14.6,3.9.4,1.2.10,75,12000,0.000000,0.00000000,0,0,True,31,0.000000,0.00000000,0,0,True,False
+"Python 3.9, oldest allowed versions",requirements-compat.txt lower bounds,3.9.25,1.26.0,2.0.0,1.11.0,1.3.0,4.4.0,0.14.0,3.8.0,1.2,98,12000,0.000000,0.00000000,0,0,True,31,0.000000,0.00000000,0,0,True,False

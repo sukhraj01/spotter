@@ -1,0 +1,9 @@
+months,equipment,ramp_22_31_minus_1_7,se,z,monotone_increasing
+Mar,Flatbed,0.0381,0.0103,3.7105,True
+Mar,Reefer,0.0093,0.0096,0.9766,False
+Jun,Flatbed,0.0418,0.0102,4.0841,True
+Jun,Reefer,0.0278,0.0126,2.2129,True
+Sep,Flatbed,0.0558,0.0123,4.5232,True
+Sep,Reefer,0.0125,0.0089,1.4044,False
+non-QE (7 months),Flatbed,0.0027,0.0051,0.5302,False
+non-QE (7 months),Reefer,-0.0026,0.0046,-0.5752,False

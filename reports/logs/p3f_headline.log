@@ -1,0 +1,110 @@
+
+### p3f_headline_scores
+| model           |   mix_MAE |   mix_MedAPE |   mix_RMSE |   common_MAE |   common_MedAPE |   common_RMSE |   pooled_MAE |   pooled_MedAPE |   pooled_RMSE |   new_MAE |   new_MedAPE |   new_RMSE |   seen_MAE |   seen_MedAPE |   seen_RMSE |   R1_MAE |   R1_MedAPE |   R1_RMSE |   R2_MAE |   R2_MedAPE |   R2_RMSE |   R3_MAE |   R3_MedAPE |   R3_RMSE |   R4_MAE |   R4_MedAPE |   R4_RMSE |   R5_MAE |   R5_MedAPE |   R5_RMSE |   R6_MAE |   R6_MedAPE |   R6_RMSE |
+|:----------------|----------:|-------------:|-----------:|-------------:|----------------:|--------------:|-------------:|----------------:|--------------:|----------:|-------------:|-----------:|-----------:|--------------:|------------:|---------:|------------:|----------:|---------:|------------:|----------:|---------:|------------:|----------:|---------:|------------:|----------:|---------:|------------:|----------:|---------:|------------:|----------:|
+| candidate-v3    |    97.059 |        1.576 |    621.171 |       96.485 |           1.555 |       621.979 |      134.940 |           2.971 |       629.693 |    99.113 |        1.730 |    596.473 |     96.778 |         1.555 |     624.558 |  149.496 |       4.475 |   558.571 |  194.800 |       5.566 |   660.633 |  173.993 |       4.603 |   685.510 |  101.957 |       1.799 |   622.902 |   90.896 |       1.427 |   612.472 |   96.464 |       1.470 |   630.327 |
+| candidate-final |   102.100 |        1.740 |    622.627 |      101.723 |           1.727 |       623.469 |      140.400 |           3.083 |       632.533 |   103.086 |        1.844 |    597.754 |    101.964 |         1.726 |     626.038 |  153.486 |       4.417 |   561.100 |  200.675 |       5.685 |   665.422 |  181.172 |       4.729 |   690.368 |  106.600 |       1.935 |   624.102 |   95.634 |       1.634 |   613.705 |  102.800 |       1.636 |   632.355 |
+| B3              |   117.651 |        2.571 |    626.311 |      117.554 |           2.566 |       627.236 |      150.908 |           3.673 |       635.534 |   116.595 |        2.591 |    601.750 |    117.796 |         2.569 |     629.679 |  160.341 |       4.618 |   563.844 |  203.888 |       5.940 |   667.290 |  186.928 |       4.985 |   692.657 |  122.128 |       2.762 |   627.867 |  111.306 |       2.454 |   617.514 |  119.095 |       2.511 |   636.082 |
+
+### p3f_headline_paired
+| model           | ref             | scope   | subset   | metric   |       A |       B |    diff |      lo |      hi | excludes_zero   |
+|:----------------|:----------------|:--------|:---------|:---------|--------:|--------:|--------:|--------:|--------:|:----------------|
+| candidate-v3    | B3              | mix     | all      | MAE      |  97.059 | 117.651 | -20.592 | -22.058 | -19.011 | True            |
+| candidate-v3    | B3              | mix     | all      | MedAPE   |   1.576 |   2.571 |  -0.996 |  -1.059 |  -0.917 | True            |
+| candidate-v3    | B3              | mix     | all      | RMSE     | 621.171 | 626.311 |  -5.140 |  -6.911 |  -3.502 | True            |
+| candidate-v3    | B3              | common  | all      | MAE      |  96.485 | 117.554 | -21.068 | -22.565 | -19.497 | True            |
+| candidate-v3    | B3              | common  | all      | MedAPE   |   1.555 |   2.566 |  -1.012 |  -1.078 |  -0.932 | True            |
+| candidate-v3    | B3              | common  | all      | RMSE     | 621.979 | 627.236 |  -5.256 |  -7.082 |  -3.563 | True            |
+| candidate-v3    | B3              | pooled  | all      | MAE      | 134.940 | 150.908 | -15.968 | -18.321 | -13.541 | True            |
+| candidate-v3    | B3              | pooled  | all      | MedAPE   |   2.971 |   3.673 |  -0.702 |  -0.993 |  -0.341 | True            |
+| candidate-v3    | B3              | pooled  | all      | RMSE     | 629.693 | 635.534 |  -5.841 |  -6.994 |  -4.634 | True            |
+| candidate-v3    | B3              | new     | all      | MAE      |  99.113 | 116.595 | -17.481 | -18.808 | -16.063 | True            |
+| candidate-v3    | B3              | new     | all      | MedAPE   |   1.730 |   2.591 |  -0.861 |  -0.925 |  -0.783 | True            |
+| candidate-v3    | B3              | new     | all      | RMSE     | 596.473 | 601.750 |  -5.277 |  -6.408 |  -4.283 | True            |
+| candidate-v3    | B3              | seen    | all      | MAE      |  96.778 | 117.796 | -21.018 | -22.541 | -19.405 | True            |
+| candidate-v3    | B3              | seen    | all      | MedAPE   |   1.555 |   2.569 |  -1.014 |  -1.080 |  -0.934 | True            |
+| candidate-v3    | B3              | seen    | all      | RMSE     | 624.558 | 629.679 |  -5.121 |  -6.988 |  -3.373 | True            |
+| candidate-v3    | B3              | R1      | all      | MAE      | 149.496 | 160.341 | -10.845 | -14.911 |  -7.504 | True            |
+| candidate-v3    | B3              | R1      | all      | MedAPE   |   4.475 |   4.618 |  -0.143 |  -0.544 |  -0.043 | True            |
+| candidate-v3    | B3              | R1      | all      | RMSE     | 558.571 | 563.844 |  -5.273 |  -7.775 |  -3.361 | True            |
+| candidate-v3    | B3              | R2      | all      | MAE      | 194.800 | 203.888 |  -9.088 | -10.824 |  -7.296 | True            |
+| candidate-v3    | B3              | R2      | all      | MedAPE   |   5.566 |   5.940 |  -0.374 |  -0.454 |  -0.266 | True            |
+| candidate-v3    | B3              | R2      | all      | RMSE     | 660.633 | 667.290 |  -6.657 |  -8.620 |  -4.607 | True            |
+| candidate-v3    | B3              | R3      | all      | MAE      | 173.993 | 186.928 | -12.935 | -16.437 |  -9.603 | True            |
+| candidate-v3    | B3              | R3      | all      | MedAPE   |   4.603 |   4.985 |  -0.383 |  -0.530 |  -0.253 | True            |
+| candidate-v3    | B3              | R3      | all      | RMSE     | 685.510 | 692.657 |  -7.147 |  -8.401 |  -5.550 | True            |
+| candidate-v3    | B3              | R4      | all      | MAE      | 101.957 | 122.128 | -20.171 | -21.808 | -18.082 | True            |
+| candidate-v3    | B3              | R4      | all      | MedAPE   |   1.799 |   2.762 |  -0.963 |  -1.082 |  -0.746 | True            |
+| candidate-v3    | B3              | R4      | all      | RMSE     | 622.902 | 627.867 |  -4.965 |  -6.588 |  -3.620 | True            |
+| candidate-v3    | B3              | R5      | all      | MAE      |  90.896 | 111.306 | -20.410 | -22.363 | -18.683 | True            |
+| candidate-v3    | B3              | R5      | all      | MedAPE   |   1.427 |   2.454 |  -1.027 |  -1.098 |  -0.952 | True            |
+| candidate-v3    | B3              | R5      | all      | RMSE     | 612.472 | 617.514 |  -5.043 |  -7.786 |  -2.683 | True            |
+| candidate-v3    | B3              | R6      | all      | MAE      |  96.464 | 119.095 | -22.632 | -25.053 | -19.622 | True            |
+| candidate-v3    | B3              | R6      | all      | MedAPE   |   1.470 |   2.511 |  -1.041 |  -1.143 |  -0.934 | True            |
+| candidate-v3    | B3              | R6      | all      | RMSE     | 630.327 | 636.082 |  -5.755 |  -8.177 |  -3.619 | True            |
+| candidate-v3    | candidate-final | mix     | all      | MAE      |  97.059 | 102.100 |  -5.040 |  -5.781 |  -4.317 | True            |
+| candidate-v3    | candidate-final | mix     | all      | MedAPE   |   1.576 |   1.740 |  -0.164 |  -0.191 |  -0.131 | True            |
+| candidate-v3    | candidate-final | mix     | all      | RMSE     | 621.171 | 622.627 |  -1.456 |  -2.074 |  -0.883 | True            |
+| candidate-v3    | candidate-final | common  | all      | MAE      |  96.485 | 101.723 |  -5.238 |  -6.017 |  -4.491 | True            |
+| candidate-v3    | candidate-final | common  | all      | MedAPE   |   1.555 |   1.727 |  -0.173 |  -0.202 |  -0.137 | True            |
+| candidate-v3    | candidate-final | common  | all      | RMSE     | 621.979 | 623.469 |  -1.490 |  -2.132 |  -0.884 | True            |
+| candidate-v3    | candidate-final | pooled  | all      | MAE      | 134.940 | 140.400 |  -5.461 |  -6.019 |  -4.953 | True            |
+| candidate-v3    | candidate-final | pooled  | all      | MedAPE   |   2.971 |   3.083 |  -0.112 |  -0.196 |   0.005 | False           |
+| candidate-v3    | candidate-final | pooled  | all      | RMSE     | 629.693 | 632.533 |  -2.841 |  -3.725 |  -2.070 | True            |
+| candidate-v3    | candidate-final | new     | all      | MAE      |  99.113 | 103.086 |  -3.973 |  -4.821 |  -3.203 | True            |
+| candidate-v3    | candidate-final | new     | all      | MedAPE   |   1.730 |   1.844 |  -0.114 |  -0.143 |  -0.080 | True            |
+| candidate-v3    | candidate-final | new     | all      | RMSE     | 596.473 | 597.754 |  -1.281 |  -1.964 |  -0.766 | True            |
+| candidate-v3    | candidate-final | seen    | all      | MAE      |  96.778 | 101.964 |  -5.186 |  -5.962 |  -4.458 | True            |
+| candidate-v3    | candidate-final | seen    | all      | MedAPE   |   1.555 |   1.726 |  -0.171 |  -0.201 |  -0.136 | True            |
+| candidate-v3    | candidate-final | seen    | all      | RMSE     | 624.558 | 626.038 |  -1.480 |  -2.108 |  -0.878 | True            |
+| candidate-v3    | candidate-final | R1      | all      | MAE      | 149.496 | 153.486 |  -3.990 |  -5.381 |  -2.753 | True            |
+| candidate-v3    | candidate-final | R1      | all      | MedAPE   |   4.475 |   4.417 |   0.058 |  -0.096 |   0.101 | False           |
+| candidate-v3    | candidate-final | R1      | all      | RMSE     | 558.571 | 561.100 |  -2.529 |  -3.505 |  -1.604 | True            |
+| candidate-v3    | candidate-final | R2      | all      | MAE      | 194.800 | 200.675 |  -5.876 |  -6.557 |  -5.223 | True            |
+| candidate-v3    | candidate-final | R2      | all      | MedAPE   |   5.566 |   5.685 |  -0.119 |  -0.164 |  -0.064 | True            |
+| candidate-v3    | candidate-final | R2      | all      | RMSE     | 660.633 | 665.422 |  -4.789 |  -5.878 |  -3.595 | True            |
+| candidate-v3    | candidate-final | R3      | all      | MAE      | 173.993 | 181.172 |  -7.179 |  -7.937 |  -6.466 | True            |
+| candidate-v3    | candidate-final | R3      | all      | MedAPE   |   4.603 |   4.729 |  -0.126 |  -0.170 |  -0.046 | True            |
+| candidate-v3    | candidate-final | R3      | all      | RMSE     | 685.510 | 690.368 |  -4.858 |  -6.118 |  -3.653 | True            |
+| candidate-v3    | candidate-final | R4      | all      | MAE      | 101.957 | 106.600 |  -4.643 |  -5.156 |  -4.095 | True            |
+| candidate-v3    | candidate-final | R4      | all      | MedAPE   |   1.799 |   1.935 |  -0.136 |  -0.210 |  -0.069 | True            |
+| candidate-v3    | candidate-final | R4      | all      | RMSE     | 622.902 | 624.102 |  -1.199 |  -1.985 |  -0.463 | True            |
+| candidate-v3    | candidate-final | R5      | all      | MAE      |  90.896 |  95.634 |  -4.739 |  -6.061 |  -3.481 | True            |
+| candidate-v3    | candidate-final | R5      | all      | MedAPE   |   1.427 |   1.634 |  -0.206 |  -0.239 |  -0.169 | True            |
+| candidate-v3    | candidate-final | R5      | all      | RMSE     | 612.472 | 613.705 |  -1.234 |  -2.191 |  -0.340 | True            |
+| candidate-v3    | candidate-final | R6      | all      | MAE      |  96.464 | 102.800 |  -6.337 |  -7.018 |  -5.739 | True            |
+| candidate-v3    | candidate-final | R6      | all      | MedAPE   |   1.470 |   1.636 |  -0.166 |  -0.201 |  -0.150 | True            |
+| candidate-v3    | candidate-final | R6      | all      | RMSE     | 630.327 | 632.355 |  -2.028 |  -2.797 |  -1.338 | True            |
+| candidate-final | B3              | mix     | all      | MAE      | 102.100 | 117.651 | -15.552 | -16.912 | -13.923 | True            |
+| candidate-final | B3              | mix     | all      | MedAPE   |   1.740 |   2.571 |  -0.832 |  -0.890 |  -0.758 | True            |
+| candidate-final | B3              | mix     | all      | RMSE     | 622.627 | 626.311 |  -3.684 |  -5.504 |  -2.116 | True            |
+| candidate-final | B3              | common  | all      | MAE      | 101.723 | 117.554 | -15.830 | -17.209 | -14.181 | True            |
+| candidate-final | B3              | common  | all      | MedAPE   |   1.727 |   2.566 |  -0.839 |  -0.898 |  -0.765 | True            |
+| candidate-final | B3              | common  | all      | RMSE     | 623.469 | 627.236 |  -3.766 |  -5.592 |  -2.128 | True            |
+| candidate-final | B3              | pooled  | all      | MAE      | 140.400 | 150.908 | -10.508 | -12.849 |  -8.031 | True            |
+| candidate-final | B3              | pooled  | all      | MedAPE   |   3.083 |   3.673 |  -0.590 |  -0.805 |  -0.330 | True            |
+| candidate-final | B3              | pooled  | all      | RMSE     | 632.533 | 635.534 |  -3.000 |  -4.193 |  -1.838 | True            |
+| candidate-final | B3              | new     | all      | MAE      | 103.086 | 116.595 | -13.508 | -14.783 | -12.071 | True            |
+| candidate-final | B3              | new     | all      | MedAPE   |   1.844 |   2.591 |  -0.747 |  -0.811 |  -0.666 | True            |
+| candidate-final | B3              | new     | all      | RMSE     | 597.754 | 601.750 |  -3.996 |  -5.178 |  -2.959 | True            |
+| candidate-final | B3              | seen    | all      | MAE      | 101.964 | 117.796 | -15.832 | -17.229 | -14.151 | True            |
+| candidate-final | B3              | seen    | all      | MedAPE   |   1.726 |   2.569 |  -0.843 |  -0.901 |  -0.768 | True            |
+| candidate-final | B3              | seen    | all      | RMSE     | 626.038 | 629.679 |  -3.641 |  -5.550 |  -1.899 | True            |
+| candidate-final | B3              | R1      | all      | MAE      | 153.486 | 160.341 |  -6.855 |  -9.848 |  -4.498 | True            |
+| candidate-final | B3              | R1      | all      | MedAPE   |   4.417 |   4.618 |  -0.201 |  -0.462 |  -0.090 | True            |
+| candidate-final | B3              | R1      | all      | RMSE     | 561.100 | 563.844 |  -2.744 |  -4.450 |  -1.326 | True            |
+| candidate-final | B3              | R2      | all      | MAE      | 200.675 | 203.888 |  -3.213 |  -4.537 |  -1.848 | True            |
+| candidate-final | B3              | R2      | all      | MedAPE   |   5.685 |   5.940 |  -0.254 |  -0.323 |  -0.169 | True            |
+| candidate-final | B3              | R2      | all      | RMSE     | 665.422 | 667.290 |  -1.868 |  -3.481 |  -0.401 | True            |
+| candidate-final | B3              | R3      | all      | MAE      | 181.172 | 186.928 |  -5.756 |  -9.304 |  -2.663 | True            |
+| candidate-final | B3              | R3      | all      | MedAPE   |   4.729 |   4.985 |  -0.257 |  -0.421 |  -0.154 | True            |
+| candidate-final | B3              | R3      | all      | RMSE     | 690.368 | 692.657 |  -2.289 |  -4.242 |  -0.463 | True            |
+| candidate-final | B3              | R4      | all      | MAE      | 106.600 | 122.128 | -15.528 | -17.382 | -13.230 | True            |
+| candidate-final | B3              | R4      | all      | MedAPE   |   1.935 |   2.762 |  -0.827 |  -0.907 |  -0.653 | True            |
+| candidate-final | B3              | R4      | all      | RMSE     | 624.102 | 627.867 |  -3.766 |  -5.319 |  -2.218 | True            |
+| candidate-final | B3              | R5      | all      | MAE      |  95.634 | 111.306 | -15.671 | -17.425 | -13.994 | True            |
+| candidate-final | B3              | R5      | all      | MedAPE   |   1.634 |   2.454 |  -0.821 |  -0.886 |  -0.754 | True            |
+| candidate-final | B3              | R5      | all      | RMSE     | 613.705 | 617.514 |  -3.809 |  -6.463 |  -1.205 | True            |
+| candidate-final | B3              | R6      | all      | MAE      | 102.800 | 119.095 | -16.295 | -18.910 | -13.310 | True            |
+| candidate-final | B3              | R6      | all      | MedAPE   |   1.636 |   2.511 |  -0.875 |  -0.962 |  -0.761 | True            |
+| candidate-final | B3              | R6      | all      | RMSE     | 632.355 | 636.082 |  -3.727 |  -6.221 |  -1.879 | True            |

@@ -1,0 +1,25 @@
+dimension,level,n,FINAL_MAE,C3b_MAE,MAE_diff,lo,hi,share_of_total_gain_pct,improves,ci_excludes_zero
+all,all,28623,101.723,98.152,-3.572,-4.232,-2.95,,True,True
+equipment,Dry Van,16177,103.913,100.57,-3.344,-3.952,-2.777,52.913,True,True
+equipment,Flatbed,5224,91.77,87.987,-3.783,-4.589,-2.952,19.333,True,True
+equipment,Reefer,7222,104.017,100.089,-3.929,-5.59,-2.14,27.754,True,True
+dist_band,300-800,9353,51.84,50.38,-1.461,-1.813,-0.978,13.363,True,True
+dist_band,800-1500,8787,102.923,100.118,-2.806,-4.054,-1.382,24.115,True,True
+dist_band,<=300,2360,25.11,23.937,-1.173,-1.464,-0.903,2.708,True,True
+dist_band,>1500,8123,180.121,172.593,-7.528,-11.103,-4.184,59.813,True,True
+origin_region,region 0 (lat 31.8 lon -93.6),3030,98.801,97.568,-1.233,-2.845,1.13,3.654,True,False
+origin_region,region 1 (lat 30.8 lon -100.2),2540,84.686,82.551,-2.135,-3.237,-1.127,5.304,True,True
+origin_region,region 2 (lat 39.5 lon -74.4),5664,96.586,91.551,-5.036,-6.366,-3.721,27.901,True,True
+origin_region,region 3 (lat 40.5 lon -87.4),5489,87.96,84.207,-3.753,-5.607,-2.265,20.151,True,True
+origin_region,region 4 (lat 33.3 lon -115.5),4817,142.437,136.465,-5.972,-8.101,-3.746,28.139,True,True
+origin_region,region 5 (lat 33.8 lon -85.5),7083,96.169,94.025,-2.143,-2.831,-1.479,14.851,True,True
+new_city,False,28623,101.723,98.152,-3.572,-4.232,-2.95,100.0,True,True
+label_type,clean label,28414,59.424,55.845,-3.579,-4.233,-2.956,99.468,True,True
+label_type,label rate/mile > 4 (outlier-flagged),209,5852.449,5849.845,-2.603,-7.025,2.805,0.532,True,False
+origin,R4,9671,106.6,103.622,-2.978,-3.427,-2.482,28.171,True,True
+origin,R5,9429,95.634,92.47,-3.164,-4.22,-2.241,29.186,True,True
+origin,R6,9523,102.8,98.223,-4.578,-5.169,-4.015,42.643,True,True
+month,07,4912,123.47,120.023,-3.447,-3.852,-3.016,16.564,True,True
+month,08,9518,90.274,87.97,-2.304,-2.778,-1.937,21.448,True,True
+month,09,9340,100.119,95.789,-4.33,-5.376,-3.231,39.563,True,True
+month,10,4853,105.255,100.531,-4.724,-5.498,-3.816,22.426,True,True

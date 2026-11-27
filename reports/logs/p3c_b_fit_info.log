@@ -1,0 +1,48 @@
+
+### p3c_b_fit_info
+| origin   | rep     | kind    |   trees_B1 |   trees_B2 |   trees_B4d |   trees_B2h | K2_choice   |   K2_weight |
+|:---------|:--------|:--------|-----------:|-----------:|------------:|------------:|:------------|------------:|
+| R1       | rolling | rolling |        144 |         11 |         794 |          47 | B2          |       1.000 |
+| R2       | rolling | rolling |        200 |         12 |         728 |          82 | B2          |       1.000 |
+| R3       | rolling | rolling |        246 |         24 |         782 |         110 | B2          |       0.800 |
+| R4       | rolling | rolling |        558 |          0 |         797 |         302 | none        |       0.000 |
+| R5       | rolling | rolling |        286 |          0 |         498 |         111 | none        |       0.000 |
+| R6       | rolling | rolling |        306 |         62 |         738 |         175 | B2          |       1.000 |
+| R4       | 0       | holdout |        370 |          0 |         604 |         205 | none        |       0.000 |
+| R4       | 1       | holdout |        298 |          0 |         540 |         138 | none        |       0.000 |
+| R4       | 2       | holdout |        238 |          0 |         456 |         292 | none        |       0.000 |
+| R4       | 3       | holdout |        247 |          0 |         274 |         176 | none        |       0.000 |
+| R4       | 4       | holdout |        206 |          0 |         328 |         110 | none        |       0.000 |
+| R4       | 5       | holdout |        464 |          0 |         671 |         216 | none        |       0.000 |
+| R4       | 6       | holdout |        288 |          0 |         468 |         142 | none        |       0.000 |
+| R4       | 7       | holdout |        240 |          0 |         800 |         174 | none        |       0.000 |
+| R4       | 8       | holdout |        376 |          0 |         458 |         146 | none        |       0.000 |
+| R4       | 9       | holdout |        356 |          0 |         356 |         135 | none        |       0.000 |
+| R5       | 0       | holdout |        350 |          0 |         524 |         212 | none        |       0.000 |
+| R5       | 1       | holdout |        406 |          0 |         650 |         218 | none        |       0.000 |
+| R5       | 2       | holdout |        284 |          0 |         544 |         186 | none        |       0.000 |
+| R5       | 3       | holdout |        298 |          0 |         573 |         116 | none        |       0.000 |
+| R5       | 4       | holdout |        406 |          0 |         476 |         204 | B1          |       0.200 |
+| R5       | 5       | holdout |        387 |          0 |         800 |          90 | B1          |       0.200 |
+| R5       | 6       | holdout |        412 |          0 |         522 |         190 | none        |       0.000 |
+| R5       | 7       | holdout |        462 |          0 |         512 |         323 | none        |       0.000 |
+| R5       | 8       | holdout |        298 |          0 |         512 |         188 | none        |       0.000 |
+| R5       | 9       | holdout |        496 |          0 |         513 |         162 | none        |       0.000 |
+| R6       | 0       | holdout |        340 |         52 |         648 |         204 | B2          |       1.000 |
+| R6       | 1       | holdout |        175 |         81 |         616 |         170 | B2          |       0.800 |
+| R6       | 2       | holdout |        323 |         24 |         634 |         136 | B2          |       1.000 |
+| R6       | 3       | holdout |        134 |         58 |         684 |         184 | B2          |       0.900 |
+| R6       | 4       | holdout |        112 |         43 |         642 |         136 | B2          |       1.000 |
+| R6       | 5       | holdout |        358 |         54 |         743 |         210 | B2          |       1.000 |
+| R6       | 6       | holdout |        105 |         55 |         791 |         197 | B2          |       0.900 |
+| R6       | 7       | holdout |        158 |         63 |         608 |          96 | B2          |       1.000 |
+| R6       | 8       | holdout |        304 |         31 |         696 |         110 | B2          |       0.900 |
+| R6       | 9       | holdout |        144 |         28 |         766 |         112 | B2          |       1.000 |
+
+### p3c_b_fit_info_summary
+| model                       |   fits |   fits_with_zero_trees |   rolling_fits_with_zero_trees |   mean_trees_when_nonzero |
+|:----------------------------|-------:|-----------------------:|-------------------------------:|--------------------------:|
+| K1 residual L2 GBM (B2)     |     36 |                     22 |                              2 |                    42.700 |
+| K5 residual Huber GBM (B2h) |     36 |                      0 |                              0 |                   166.800 |
+| K3 Huber GBM (B4d)          |     36 |                      0 |                              0 |                   604.100 |
+| B1' L2 GBM                  |     36 |                      0 |                              0 |                   299.300 |

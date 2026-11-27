@@ -1,0 +1,11 @@
+entry,wall_seconds,user_seconds,sys_seconds,peak_rss_mb,note
+venv creation + pip install -r requirements.txt,17.73,11.75,2.9,246.6,"fresh clone of release branch at f145d43, fresh virtualenv"
+scripts/setup_data.sh (original hyphenated files -> data/),0.04,0.01,0.01,2.1,sha256 of the four copies equal docs/data_checksums.sha256
+"scripts/predict.sh (candidate-v3, first run in the fresh clone)",63.4,26.79,1.24,342.8,outputs identical to recorded sha256: True; PNG identical: True; predict.sh runtime: 64 s
+scripts/verify_outputs.sh (candidate-v3),0.71,0.62,0.08,116.5,"schema, ID set, no NaN/non-positive, score.py, sha256: PASS"
+scripts/predict_candidate_final.sh (candidate-final),14.61,76.85,25.1,326.5,outputs identical to recorded sha256: True
+scripts/verify_outputs.sh outputs/candidate,0.71,0.62,0.08,116.4,sha256: PASS
+"pytest -q tests (whole suite, before run_all.sh)",166.38,899.08,275.36,415.3,"67 passed, 1 skipped, 534 warnings in 165.98s (0:02:45)"
+"scripts/predict.sh (second run, warm)",26.69,25.55,0.88,358.2,outputs identical to recorded sha256: True
+"scripts/run_all.sh (all phases, from the raw data)",12171.21,55305.97,7806.39,4450.7,shipped outputs identical to recorded sha256 after the run: True; candidate-final outputs identical: True; run_all.sh finished OK in 12171 s
+"pytest -q tests (inside run_all.sh, caches present)",156.57,,,,"68 passed, 534 warnings in 156.57s"

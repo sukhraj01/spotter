@@ -1,0 +1,4 @@
+part,n,max_abs_diff_usd,max_rel_diff
+rolling R1-R6,57746,0.0,0.0
+city holdout R4-R6 x 10,35737,0.0,0.0
+mix MAE shipped / evaluated,0,97.05944016056876,97.05944016056876

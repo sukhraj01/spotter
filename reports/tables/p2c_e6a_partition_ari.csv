@@ -1,0 +1,4 @@
+n_init,n_orderings,ARI_pairwise_mean,ARI_pairwise_min,ARI_vs_sorted_mean,ARI_vs_sorted_min,ARI_appearance_vs_sorted,distinct_partitions
+1,50,0.7493,0.4048,0.7887,0.5139,0.5468,31
+10,50,0.8839,0.6964,0.8943,0.729,0.8803,16
+50,50,0.9531,0.7937,0.9639,0.8349,1.0,5

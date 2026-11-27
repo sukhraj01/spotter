@@ -1,0 +1,80 @@
+......................................................................   [100%]
+=============================== warnings summary ===============================
+tests/test_p3b.py: 4 warnings
+tests/test_p3c.py: 2 warnings
+tests/test_p3e.py: 2 warnings
+tests/test_phase1.py: 36 warnings
+tests/test_phase2a.py: 10 warnings
+tests/test_phase2c.py: 6 warnings
+  <repo>/src/split.py:67: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    end = min(origin + pd.DateOffset(months=2) - pd.Timedelta(days=1), LAST_LABEL_DATE)
+
+tests/test_p3b.py: 28 warnings
+tests/test_p3c.py: 1 warning
+tests/test_phase1.py: 1 warning
+tests/test_phase2a.py: 50 warnings
+tests/test_phase2c.py: 82 warnings
+  <repo>/src/models.py:242: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    o = pd.Timestamp(origin); cut = o - pd.Timedelta(days=61)
+
+tests/test_p3b.py: 28 warnings
+tests/test_p3c.py: 1 warning
+tests/test_phase1.py: 1 warning
+tests/test_phase2a.py: 50 warnings
+tests/test_phase2c.py: 82 warnings
+  <repo>/src/models.py:243: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    if frame.date.min() > cut - pd.Timedelta(days=30):
+
+tests/test_p3b.py: 4 warnings
+tests/test_p3c.py: 26 warnings
+tests/test_p3e.py: 1 warning
+  <repo>/src/p3b_models.py:205: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    o = pd.Timestamp(origin); cut = o - pd.Timedelta(days=61)
+
+tests/test_p3b.py: 4 warnings
+tests/test_p3c.py: 26 warnings
+tests/test_p3e.py: 1 warning
+  <repo>/src/p3b_models.py:206: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    if frame.date.min() > cut - pd.Timedelta(days=30): cut = frame.date.min() + (o - frame.date.min()) / 2
+
+tests/test_p3b.py::test_quote_signal_feature_never_reads_test_rows
+  <repo>/tests/test_p3b.py:46: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    cut = tr.date.max() - pd.Timedelta(days=29); tr2 = tr.copy(); tr2.loc[tr2.date >= cut, "quote_signal"] = 99.0
+
+tests/test_p3b.py::test_quote_signal_feature_never_reads_test_rows
+tests/test_p3b.py::test_quote_signal_feature_never_reads_test_rows
+  <repo>/tests/test_p3b.py:48: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    early = tr[(tr.date >= tr.date.min() + pd.Timedelta(days=70)) & (tr.date < cut - pd.Timedelta(days=1))].head(3000)
+
+tests/test_p3b.py::test_gbm_suite_label_free_and_deterministic
+  <repo>/tests/test_p3b.py:64: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    o, tr, te, ctx = R5; tr = tr[tr.date >= o - pd.Timedelta(days=100)]; y = np.log(tr[LABEL].values)
+
+tests/test_p3b.py: 48 warnings
+tests/test_p3c.py: 24 warnings
+tests/test_phase2a.py: 4 warnings
+  <repo>/.venv/lib/python3.14/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+    eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+
+tests/test_p3e.py::test_reading_module_default_reproduces_shipped_weight_layer
+tests/test_p3e.py::test_reading_module_default_reproduces_shipped_weight_layer
+  <repo>/src/p3e_readings.py:73: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    o = pd.Timestamp(origin); cut = o - pd.Timedelta(days=61)
+
+tests/test_p3e.py::test_reading_module_default_reproduces_shipped_weight_layer
+tests/test_p3e.py::test_reading_module_default_reproduces_shipped_weight_layer
+  <repo>/src/p3e_readings.py:74: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    if frame.date.min() > cut - pd.Timedelta(days=30): cut = frame.date.min() + (o - frame.date.min()) / 2
+
+tests/test_phase2a.py::test_joint_ridge_runs_and_handles_unseen_city
+tests/test_phase2a.py::test_joint_ridge_runs_and_handles_unseen_city
+  <repo>/src/models.py:329: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    o = pd.Timestamp(origin); cut = o - pd.Timedelta(days=61)
+
+tests/test_phase2a.py::test_joint_ridge_runs_and_handles_unseen_city
+tests/test_phase2a.py::test_joint_ridge_runs_and_handles_unseen_city
+  <repo>/src/models.py:330: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    if frame.date.min() > cut - pd.Timedelta(days=30):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+70 passed, 534 warnings in 195.06s (0:03:15)

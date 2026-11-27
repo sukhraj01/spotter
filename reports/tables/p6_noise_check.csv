@@ -1,0 +1,9 @@
+equipment,group,pooled_prem,Q,df,p_heterogeneity,sd_across_months,mean_se
+flatbed,non-quarter-end months (7),0.0694,3.2908,6.0,0.7716,0.0035,0.0047
+flatbed,Mar vs pooled non-QE,0.1041,,,0.0,9.2916,0.0033
+flatbed,Jun vs pooled non-QE,0.1014,,,0.0,8.6906,0.0032
+flatbed,Sep vs pooled non-QE,0.0976,,,0.0,5.7119,0.0046
+reefer,non-quarter-end months (7),0.1148,2.7298,6.0,0.8419,0.0025,0.0043
+reefer,Mar vs pooled non-QE,0.1247,,,0.0287,2.187,0.0043
+reefer,Jun vs pooled non-QE,0.1317,,,0.0,4.0713,0.0038
+reefer,Sep vs pooled non-QE,0.1276,,,0.0009,3.3297,0.0035

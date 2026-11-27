@@ -1,0 +1,9 @@
+distribution,model,mean_error_pct,rms_pct,expected_MAE_at_policy_s1,s_opt,expected_MAE_at_s_opt,gain_from_s_opt,policy_optimal
+(i) empirical (six origins),FINAL,-1.8903,3.0392,137.2452,1.03,120.055,17.1902,False
+(i) empirical (six origins),B3,-1.8903,3.0392,147.4214,1.03,131.2167,16.2047,False
+"(ii) normal(0, historical RMS)",FINAL,-0.0,2.9926,128.4848,1.01,126.8706,1.6142,False
+"(ii) normal(0, historical RMS)",B3,-0.0,2.9926,139.2995,1.01,137.5948,1.7046,False
+(iii-a) empirical +1pp,FINAL,-0.8903,2.5409,127.0974,1.02,120.0781,7.0193,False
+(iii-a) empirical +1pp,B3,-0.8903,2.5409,138.0581,1.02,131.233,6.8252,False
+(iii-b) empirical -1pp,FINAL,-2.8903,3.744,151.2932,1.04,120.0277,31.2655,False
+(iii-b) empirical -1pp,B3,-2.8903,3.744,160.1408,1.04,131.1984,28.9423,False

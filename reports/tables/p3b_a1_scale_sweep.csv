@@ -1,0 +1,253 @@
+scope,model,labels,s,MAE,MedAPE,RMSE
+common,FINAL,all rows,0.95,183.1892,5.38,649.7229
+common,FINAL,all rows,0.955,171.922,4.8824,645.8859
+common,FINAL,all rows,0.96,160.8903,4.3844,642.3077
+common,FINAL,all rows,0.965,150.185,3.8892,638.9928
+common,FINAL,all rows,0.97,139.9788,3.3993,635.9452
+common,FINAL,all rows,0.975,130.484,2.9334,633.1689
+common,FINAL,all rows,0.98,121.9198,2.5087,630.6672
+common,FINAL,all rows,0.985,114.5484,2.1672,628.4437
+common,FINAL,all rows,0.99,108.5775,1.9326,626.5011
+common,FINAL,all rows,0.995,104.2795,1.7898,624.8422
+common,FINAL,all rows,1.0,101.7234,1.7274,623.4692
+common,FINAL,all rows,1.005,100.9959,1.7379,622.3839
+common,FINAL,all rows,1.01,102.0645,1.8388,621.588
+common,FINAL,all rows,1.015,104.8694,1.9964,621.0825
+common,FINAL,all rows,1.02,109.2674,2.1994,620.8681
+common,FINAL,all rows,1.025,115.0612,2.48,620.9451
+common,FINAL,all rows,1.03,121.9799,2.8345,621.3135
+common,FINAL,all rows,1.035,129.8859,3.2574,621.9726
+common,FINAL,all rows,1.04,138.5881,3.7105,622.9216
+common,FINAL,all rows,1.045,148.0096,4.1927,624.1592
+common,FINAL,all rows,1.05,157.9904,4.6809,625.6836
+common,FINAL,outlier rows removed,0.95,140.64,5.3535,221.7332
+common,FINAL,outlier rows removed,0.955,129.3747,4.8562,213.2463
+common,FINAL,outlier rows removed,0.96,118.3468,4.3581,205.2911
+common,FINAL,outlier rows removed,0.965,107.6476,3.8615,197.9316
+common,FINAL,outlier rows removed,0.97,97.4512,3.3736,191.2366
+common,FINAL,outlier rows removed,0.975,87.9714,2.9103,185.2782
+common,FINAL,outlier rows removed,0.98,79.4292,2.4875,180.1294
+common,FINAL,outlier rows removed,0.985,72.0885,2.15,175.8615
+common,FINAL,outlier rows removed,0.99,66.1585,1.9157,172.5397
+common,FINAL,outlier rows removed,0.995,61.9138,1.7734,170.2196
+common,FINAL,outlier rows removed,1.0,59.4237,1.7141,168.9423
+common,FINAL,outlier rows removed,1.005,58.7758,1.7235,168.7315
+common,FINAL,outlier rows removed,1.01,59.9371,1.8244,169.5913
+common,FINAL,outlier rows removed,1.015,62.8476,1.9775,171.5054
+common,FINAL,outlier rows removed,1.02,67.3628,2.1795,174.4393
+common,FINAL,outlier rows removed,1.025,73.2842,2.4585,178.3426
+common,FINAL,outlier rows removed,1.03,80.3386,2.8155,183.1533
+common,FINAL,outlier rows removed,1.035,88.3876,3.2326,188.8021
+common,FINAL,outlier rows removed,1.04,97.2387,3.6893,195.2162
+common,FINAL,outlier rows removed,1.045,106.8144,4.1698,202.3229
+common,FINAL,outlier rows removed,1.05,116.9535,4.6596,210.0518
+common,B3,all rows,0.95,186.607,5.5602,653.4058
+common,B3,all rows,0.955,176.4382,5.0736,649.5849
+common,B3,all rows,0.96,166.7142,4.6089,646.0213
+common,B3,all rows,0.965,157.5471,4.1713,642.7193
+common,B3,all rows,0.97,149.0444,3.784,639.683
+common,B3,all rows,0.975,141.302,3.4403,636.916
+common,B3,all rows,0.98,134.4151,3.1551,634.4221
+common,B3,all rows,0.985,128.4863,2.9423,632.2043
+common,B3,all rows,0.99,123.6412,2.7655,630.2656
+common,B3,all rows,0.995,119.9538,2.6498,628.6086
+common,B3,all rows,1.0,117.5538,2.5663,627.2356
+common,B3,all rows,1.005,116.4449,2.5202,626.1483
+common,B3,all rows,1.01,116.74,2.5248,625.3483
+common,B3,all rows,1.015,118.3805,2.5932,624.8367
+common,B3,all rows,1.02,121.3684,2.7146,624.6141
+common,B3,all rows,1.025,125.5672,2.888,624.681
+common,B3,all rows,1.03,130.976,3.1256,625.0372
+common,B3,all rows,1.035,137.4597,3.4069,625.6822
+common,B3,all rows,1.04,144.851,3.7481,626.6151
+common,B3,all rows,1.045,153.031,4.1418,627.8346
+common,B3,all rows,1.05,161.8825,4.5869,629.3391
+common,B3,outlier rows removed,0.95,144.0101,5.5337,227.96
+common,B3,outlier rows removed,0.955,133.851,5.0465,219.6804
+common,B3,outlier rows removed,0.96,124.14,4.5809,211.9313
+common,B3,outlier rows removed,0.965,114.99,4.1366,204.7732
+common,B3,outlier rows removed,0.97,106.5093,3.7489,198.2699
+common,B3,outlier rows removed,0.975,98.7944,3.4093,192.4879
+common,B3,outlier rows removed,0.98,91.9414,3.1326,187.4939
+common,B3,outlier rows removed,0.985,86.0534,2.9186,183.3523
+common,B3,outlier rows removed,0.99,81.2573,2.7409,180.1219
+common,B3,outlier rows removed,0.995,77.6272,2.6285,177.8524
+common,B3,outlier rows removed,1.0,75.2941,2.5445,176.5809
+common,B3,outlier rows removed,1.005,74.2615,2.4988,176.3288
+common,B3,outlier rows removed,1.01,74.6433,2.5007,177.1007
+common,B3,outlier rows removed,1.015,76.3803,2.5678,178.8831
+common,B3,outlier rows removed,1.02,79.4747,2.6905,181.6464
+common,B3,outlier rows removed,1.025,83.7889,2.8586,185.3467
+common,B3,outlier rows removed,1.03,89.322,3.0964,189.9293
+common,B3,outlier rows removed,1.035,95.9379,3.3706,195.332
+common,B3,outlier rows removed,1.04,103.468,3.7171,201.489
+common,B3,outlier rows removed,1.045,111.7928,4.1134,208.3332
+common,B3,outlier rows removed,1.05,120.7938,4.5532,215.7995
+common,INCUMBENT,all rows,0.95,183.8123,5.3754,650.84
+common,INCUMBENT,all rows,0.955,172.6162,4.8774,646.9512
+common,INCUMBENT,all rows,0.96,161.6836,4.3794,643.3196
+common,INCUMBENT,all rows,0.965,151.1187,3.8836,639.9496
+common,INCUMBENT,all rows,0.97,141.0957,3.3972,636.8452
+common,INCUMBENT,all rows,0.975,131.8168,2.9292,634.0104
+common,INCUMBENT,all rows,0.98,123.4928,2.5324,631.4489
+common,INCUMBENT,all rows,0.985,116.3702,2.2062,629.1638
+common,INCUMBENT,all rows,0.99,110.559,1.9904,627.1584
+common,INCUMBENT,all rows,0.995,106.3042,1.8553,625.4353
+common,INCUMBENT,all rows,1.0,103.7474,1.8188,623.9968
+common,INCUMBENT,all rows,1.005,102.9483,1.8264,622.8448
+common,INCUMBENT,all rows,1.01,103.8942,1.9175,621.981
+common,INCUMBENT,all rows,1.015,106.5127,2.0656,621.4066
+common,INCUMBENT,all rows,1.02,110.6525,2.2711,621.1224
+common,INCUMBENT,all rows,1.025,116.151,2.5386,621.1288
+common,INCUMBENT,all rows,1.03,122.812,2.8841,621.4257
+common,INCUMBENT,all rows,1.035,130.4646,3.2897,622.0128
+common,INCUMBENT,all rows,1.04,138.9673,3.7377,622.8892
+common,INCUMBENT,all rows,1.045,148.1764,4.2051,624.0537
+common,INCUMBENT,all rows,1.05,157.9751,4.6886,625.5048
+common,INCUMBENT,outlier rows removed,0.95,141.2673,5.3499,224.5569
+common,INCUMBENT,outlier rows removed,0.955,130.0738,4.8518,216.0031
+common,INCUMBENT,outlier rows removed,0.96,119.1456,4.3536,207.9665
+common,INCUMBENT,outlier rows removed,0.965,108.5879,3.8585,200.5093
+common,INCUMBENT,outlier rows removed,0.97,98.5761,3.3751,193.6983
+common,INCUMBENT,outlier rows removed,0.975,89.3138,2.9091,187.604
+common,INCUMBENT,outlier rows removed,0.98,81.0135,2.5091,182.2983
+common,INCUMBENT,outlier rows removed,0.985,73.9233,2.1878,177.8518
+common,INCUMBENT,outlier rows removed,0.99,68.1543,1.9713,174.3302
+common,INCUMBENT,outlier rows removed,0.995,63.9531,1.8416,171.7904
+common,INCUMBENT,outlier rows removed,1.0,61.4623,1.8044,170.2763
+common,INCUMBENT,outlier rows removed,1.005,60.7422,1.8132,169.8154
+common,INCUMBENT,outlier rows removed,1.01,61.7799,1.8981,170.4162
+common,INCUMBENT,outlier rows removed,1.015,64.5026,2.049,172.0677
+common,INCUMBENT,outlier rows removed,1.02,68.7577,2.2539,174.74
+common,INCUMBENT,outlier rows removed,1.025,74.3816,2.5216,178.3872
+common,INCUMBENT,outlier rows removed,1.03,81.1765,2.8582,182.9511
+common,INCUMBENT,outlier rows removed,1.035,88.9703,3.2665,188.365
+common,INCUMBENT,outlier rows removed,1.04,97.6204,3.7132,194.558
+common,INCUMBENT,outlier rows removed,1.045,106.9821,4.1765,201.4583
+common,INCUMBENT,outlier rows removed,1.05,116.9378,4.6651,208.9957
+mix,FINAL,all rows,0.95,183.438,5.3879,648.9918
+mix,FINAL,all rows,0.955,172.184,4.8904,645.1378
+mix,FINAL,all rows,0.96,161.1663,4.3925,641.5437
+mix,FINAL,all rows,0.965,150.4819,3.8965,638.2141
+mix,FINAL,all rows,0.97,140.2988,3.4082,635.153
+mix,FINAL,all rows,0.975,130.8281,2.9444,632.3644
+mix,FINAL,all rows,0.98,122.2849,2.5224,629.8521
+mix,FINAL,all rows,0.985,114.927,2.1818,627.6194
+mix,FINAL,all rows,0.99,108.9691,1.9469,625.6692
+mix,FINAL,all rows,0.995,104.6686,1.8022,624.0043
+mix,FINAL,all rows,1.0,102.0996,1.74,622.627
+mix,FINAL,all rows,1.005,101.3513,1.7509,621.5392
+mix,FINAL,all rows,1.01,102.3919,1.8478,620.7425
+mix,FINAL,all rows,1.015,105.1586,2.0006,620.2379
+mix,FINAL,all rows,1.02,109.5128,2.2034,620.0261
+mix,FINAL,all rows,1.025,115.2541,2.4825,620.1074
+mix,FINAL,all rows,1.03,122.1282,2.8346,620.4817
+mix,FINAL,all rows,1.035,130.0007,3.2533,621.1484
+mix,FINAL,all rows,1.04,138.6745,3.705,622.1065
+mix,FINAL,all rows,1.045,148.065,4.1844,623.3547
+mix,FINAL,all rows,1.05,158.0188,4.6728,624.891
+mix,FINAL,outlier rows removed,0.95,140.9017,5.3638,222.1205
+mix,FINAL,outlier rows removed,0.955,129.6498,4.8663,213.6327
+mix,FINAL,outlier rows removed,0.96,118.636,4.3684,205.6749
+mix,FINAL,outlier rows removed,0.965,107.9579,3.8725,198.311
+mix,FINAL,outlier rows removed,0.97,97.7849,3.3838,191.6095
+mix,FINAL,outlier rows removed,0.975,88.3294,2.9201,185.642
+mix,FINAL,outlier rows removed,0.98,79.8082,2.5011,180.4815
+mix,FINAL,outlier rows removed,0.985,72.4812,2.1641,176.1991
+mix,FINAL,outlier rows removed,0.99,66.5643,1.9313,172.8602
+mix,FINAL,outlier rows removed,0.995,62.317,1.7855,170.5206
+mix,FINAL,outlier rows removed,1.0,59.8139,1.7256,169.2222
+mix,FINAL,outlier rows removed,1.005,59.145,1.7368,168.9892
+mix,FINAL,outlier rows removed,1.01,60.2781,1.8331,169.8265
+mix,FINAL,outlier rows removed,1.015,63.15,1.9828,171.7186
+mix,FINAL,outlier rows removed,1.02,67.6211,2.1835,174.6313
+mix,FINAL,outlier rows removed,1.025,73.4893,2.4614,178.5146
+mix,FINAL,outlier rows removed,1.03,80.4988,2.8151,183.3068
+mix,FINAL,outlier rows removed,1.035,88.5141,3.2303,188.9385
+mix,FINAL,outlier rows removed,1.04,97.3364,3.6824,195.337
+mix,FINAL,outlier rows removed,1.045,106.8807,4.1618,202.4293
+mix,FINAL,outlier rows removed,1.05,116.9926,4.6502,210.1451
+mix,B3,all rows,0.95,186.7169,5.5632,652.5795
+mix,B3,all rows,0.955,176.5454,5.0775,648.7428
+mix,B3,all rows,0.96,166.8195,4.614,645.1646
+mix,B3,all rows,0.965,157.6516,4.1716,641.8491
+mix,B3,all rows,0.97,149.1484,3.7817,638.8005
+mix,B3,all rows,0.975,141.4041,3.4392,636.0227
+mix,B3,all rows,0.98,134.5159,3.1612,633.5193
+mix,B3,all rows,0.985,128.5866,2.9457,631.2936
+mix,B3,all rows,0.99,123.74,2.7679,629.3487
+mix,B3,all rows,0.995,120.053,2.6529,627.687
+mix,B3,all rows,1.0,117.6513,2.5715,626.311
+mix,B3,all rows,1.005,116.5404,2.5241,625.2225
+mix,B3,all rows,1.01,116.8348,2.5293,624.423
+mix,B3,all rows,1.015,118.4735,2.5987,623.9137
+mix,B3,all rows,1.02,121.4586,2.7178,623.6952
+mix,B3,all rows,1.025,125.6564,2.893,623.7679
+mix,B3,all rows,1.03,131.0625,3.128,624.1316
+mix,B3,all rows,1.035,137.5439,3.4095,624.7857
+mix,B3,all rows,1.04,144.9331,3.7557,625.7293
+mix,B3,all rows,1.045,153.1104,4.1477,626.9611
+mix,B3,all rows,1.05,161.9611,4.5858,628.4794
+mix,B3,outlier rows removed,0.95,144.1335,5.5318,228.1006
+mix,B3,outlier rows removed,0.955,133.9717,5.0477,219.8188
+mix,B3,outlier rows removed,0.96,124.2588,4.5847,212.0666
+mix,B3,outlier rows removed,0.965,115.108,4.1411,204.9042
+mix,B3,outlier rows removed,0.97,106.6269,3.7528,198.3953
+mix,B3,outlier rows removed,0.975,98.9101,3.4143,192.6063
+mix,B3,outlier rows removed,0.98,92.0558,3.1364,187.6037
+mix,B3,outlier rows removed,0.985,86.1674,2.9214,183.4521
+mix,B3,outlier rows removed,0.99,81.3697,2.7426,180.2104
+mix,B3,outlier rows removed,0.995,77.7401,2.6319,177.9288
+mix,B3,outlier rows removed,1.0,75.4052,2.5486,176.6448
+mix,B3,outlier rows removed,1.005,74.3707,2.5014,176.3805
+mix,B3,outlier rows removed,1.01,74.7517,2.507,177.141
+mix,B3,outlier rows removed,1.015,76.4869,2.5736,178.9136
+mix,B3,outlier rows removed,1.02,79.5784,2.6949,181.6688
+mix,B3,outlier rows removed,1.025,83.8916,2.866,185.3629
+mix,B3,outlier rows removed,1.03,89.4218,3.0999,189.9411
+mix,B3,outlier rows removed,1.035,96.0354,3.3808,195.3412
+mix,B3,outlier rows removed,1.04,103.5634,3.7251,201.4969
+mix,B3,outlier rows removed,1.045,111.8853,4.1159,208.341
+mix,B3,outlier rows removed,1.05,120.8855,4.5552,215.8079
+mix,INCUMBENT,all rows,0.95,184.1852,5.3838,650.2101
+mix,INCUMBENT,all rows,0.955,173.0005,4.8858,646.2999
+mix,INCUMBENT,all rows,0.96,162.0822,4.388,642.6478
+mix,INCUMBENT,all rows,0.965,151.5361,3.8938,639.2581
+mix,INCUMBENT,all rows,0.97,141.5327,3.409,636.1353
+mix,INCUMBENT,all rows,0.975,132.2729,2.9451,633.2832
+mix,INCUMBENT,all rows,0.98,123.9592,2.5467,630.7056
+mix,INCUMBENT,all rows,0.985,116.8373,2.2245,628.4059
+mix,INCUMBENT,all rows,0.99,111.0278,2.0065,626.3872
+mix,INCUMBENT,all rows,0.995,106.7645,1.8706,624.6522
+mix,INCUMBENT,all rows,1.0,104.1838,1.8312,623.2035
+mix,INCUMBENT,all rows,1.005,103.3513,1.8405,622.0429
+mix,INCUMBENT,all rows,1.01,104.2538,1.9271,621.1721
+mix,INCUMBENT,all rows,1.015,106.817,2.0728,620.5923
+mix,INCUMBENT,all rows,1.02,110.9014,2.2765,620.3043
+mix,INCUMBENT,all rows,1.025,116.3351,2.5417,620.3086
+mix,INCUMBENT,all rows,1.03,122.936,2.8832,620.605
+mix,INCUMBENT,all rows,1.035,130.5382,3.2856,621.1931
+mix,INCUMBENT,all rows,1.04,138.9961,3.7303,622.0721
+mix,INCUMBENT,all rows,1.045,148.1653,4.1953,623.2406
+mix,INCUMBENT,all rows,1.05,157.9258,4.6818,624.6971
+mix,INCUMBENT,outlier rows removed,0.95,141.6521,5.3611,225.1343
+mix,INCUMBENT,outlier rows removed,0.955,130.4701,4.863,216.5743
+mix,INCUMBENT,outlier rows removed,0.96,119.5563,4.3651,208.5289
+mix,INCUMBENT,outlier rows removed,0.965,109.0176,3.871,201.0599
+mix,INCUMBENT,outlier rows removed,0.97,99.0256,3.3864,194.2338
+mix,INCUMBENT,outlier rows removed,0.975,89.7825,2.9238,188.1205
+mix,INCUMBENT,outlier rows removed,0.98,81.4925,2.5258,182.7917
+mix,INCUMBENT,outlier rows removed,0.985,74.4031,2.2053,178.3176
+mix,INCUMBENT,outlier rows removed,0.99,68.6358,1.9884,174.7643
+mix,INCUMBENT,outlier rows removed,0.995,64.426,1.8561,172.1889
+mix,INCUMBENT,outlier rows removed,1.0,61.9112,1.8153,170.636
+mix,INCUMBENT,outlier rows removed,1.005,61.1574,1.8254,170.1341
+mix,INCUMBENT,outlier rows removed,1.01,62.1513,1.9086,170.6928
+mix,INCUMBENT,outlier rows removed,1.015,64.8183,2.0559,172.3019
+mix,INCUMBENT,outlier rows removed,1.02,69.0175,2.257,174.9327
+mix,INCUMBENT,outlier rows removed,1.025,74.576,2.5237,178.5401
+mix,INCUMBENT,outlier rows removed,1.03,81.3102,2.8594,183.0662
+mix,INCUMBENT,outlier rows removed,1.035,89.0531,3.2623,188.4449
+mix,INCUMBENT,outlier rows removed,1.04,97.6581,3.7052,194.6053
+mix,INCUMBENT,outlier rows removed,1.045,106.9795,4.1697,201.4754
+mix,INCUMBENT,outlier rows removed,1.05,116.8965,4.6563,208.9852

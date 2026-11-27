@@ -1,0 +1,72 @@
+{
+ "verdict": "PASS_WITH_NOTES",
+ "comparison_tier": "DIVERGENT",
+ "tier_detail": "registered tiers: EXACT max<=0.01; CLOSE max<=1.00 and every cell MAE diff<0.05; else DIVERGENT. Layers below K5 are EXACT; divergence confined to the K5 GBM layer (spec gaps).",
+ "blocking_findings": [],
+ "non_blocking_findings": [
+  "K5 GBM layer not reproducible from the documents (draw_configs order, OOF fold cut, early-stopping details, init score, SINGLE seed): add the recipes (AUDIT3_AMBIGUITIES.md G1-G6)",
+  "K5 sensitivity to unweighted residual centring (+1.42 MAE) and weights-in-CV (+0.16) not disclosed; builder's A3 table covers C3b only",
+  "mutations (ii) and (iii) are each caught by one dedicated test only; (iii) is invisible to leakage canaries and to the c-huge equivalence",
+  "my own build had a non-canonical quarter-end premium step (1.8e-12 USD under shuffles): fixed, hashes unchanged",
+  "selection across 26 registered challengers and shared R1-R6 rows acknowledged by builder; Holm/bootstrap not re-run"
+ ],
+ "undetected_mutations": [],
+ "counts": {
+  "validation_rows": 12000,
+  "december_rows": 31,
+  "claims_rows_verified": 27,
+  "pytest_passed": 14,
+  "mutations_tested": 5,
+  "mutations_detected": 5,
+  "readings_screened_for_GBM_layer": 96
+ },
+ "prediction_diff_vs_candidate_v3": {
+  "max_abs_usd": 24.13,
+  "mean_abs_usd": 1.2945,
+  "median_abs_usd": 0.8,
+  "rows_gt_0.01": 11890,
+  "rows_gt_0.5": 7879,
+  "rows_gt_1": 4955,
+  "rows_gt_5": 405,
+  "december_max_abs_usd": 0.52,
+  "correction_signal_corr": 0.9932
+ },
+ "layer_exactness": {
+  "candidate_final_vs_outputs_candidate_max_abs_usd": 0.0,
+  "C3b_vs_outputs_candidate_v2_max_abs_usd": 0.0,
+  "K5_vs_outputs_candidate_v3_max_abs_usd": 24.13
+ },
+ "rolling_common_MAE": {
+  "B3": [
+   117.554,
+   117.554
+  ],
+  "final": [
+   101.723,
+   101.723
+  ],
+  "C3b": [
+   98.152,
+   98.152
+  ],
+  "K5": [
+   96.512,
+   96.486
+  ],
+  "note": "[mine, builder]"
+ },
+ "determinism": {
+  "byte_identical_runs": 6,
+  "includes_fresh_venv": true,
+  "order_independent_bitwise": true,
+  "no_canonical_sort_max_abs_usd": [
+   25.27,
+   30.48,
+   23.58
+  ]
+ },
+ "score_py_validates": true,
+ "would_submit": true,
+ "contamination": "allowed brief contains builder results (not used); base stack inherits round-2 port of candidate-final behaviours; src/scripts/tests/git history never read",
+ "src_read": false
+}

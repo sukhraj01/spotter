@@ -1,0 +1,39 @@
+{
+ "status": "CANDIDATE - not final until the blind-rebuild check passes",
+ "rolling_result_name": "P2A_E4b_disterms",
+ "features": {
+  "dow": true,
+  "dist_terms": true,
+  "market_index": "not used (Phase 1)",
+  "evidence": "reports/tables/p1_adopted.json; reports/tables/p2a_e4ab_decision.csv"
+ },
+ "outlier_treatment": {
+  "choice": "T0",
+  "evidence": "reports/tables/p2a_e1a_rule_check.csv; reports/tables/p2a_e1b_decision_rule.csv"
+ },
+ "level_adaptation": null,
+ "window": {
+  "choice": "S0 expanding",
+  "evidence": "reports/tables/p1_adopted.json"
+ },
+ "family": {
+  "choice": "log-linear (L2)",
+  "evidence": "reports/phase1_findings.md (P3 LightGBM comparison); reports/tables/p2a_e4ab_decision.csv"
+ },
+ "city": {
+  "choice": "incumbent",
+  "nn_km": null,
+  "base": "shared shrunk city effect (region-mean fallback k=6) + shrunk lane effect, lambda by nested time CV",
+  "evidence": "reports/tables/p2a_e3_decision.csv"
+ },
+ "residual_gbm": {
+  "adopted": false,
+  "evidence": "reports/tables/p2a_e4ab_decision.csv"
+ },
+ "quarter_end": {
+  "lambda": 0.5,
+  "applies_to": "December rows only, Flatbed and Reefer only, uniform across the month, no ramp; never November, never Dry Van, never the December chart (Dry Van)",
+  "evidence": "reports/tables/p2a_qe_adopted.json"
+ },
+ "december": "day-of-week calendar effect only; level = persistence of the training level; holiday effects cannot be learned from Jan-Oct"
+}

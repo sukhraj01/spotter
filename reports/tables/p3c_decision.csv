@@ -1,0 +1,7 @@
+step,incumbent,note,mix_gain_over_incumbent,ci_lo,ci_hi,replaces
+start,R,R clears the gate vs candidate-final,,,,
+K1 not eligible,R,"clears vs R: False, clears gate: True",,,,
+K5 vs incumbent R,R,,1.7092,-1.9492,-1.4243,True
+K3 not eligible,K5,"clears vs R: False, clears gate: True",,,,
+K2 not eligible,K5,"clears vs R: False, clears gate: True",,,,
+FINAL CANDIDATE,K5,,,,,

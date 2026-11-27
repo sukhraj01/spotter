@@ -1,0 +1,12 @@
+item,value
+K5 selected configuration,"{'num_leaves': 15, 'max_depth': 3, 'min_child_samples': 50, 'learning_rate': 0.03, 'feature_fraction': 0.6, 'bagging_fraction': 0.7, 'lambda_l2': 0.0, 'alpha': 0.05}"
+K5 trees at refit,243
+"K5 inner-CV score (mean rate-space MAE, 2 blocks)",52.46704591353877
+zero-correction comparator score (same blocks),54.33530688306821
+share of window rows with weight < 0.999,0.17829166666666665
+bag: lambda_city per member (min / max),2 / 2
+bag: lambda_lane per member (min / max),10 / 10
+"single partition: lambda_city, lambda_lane","2, 10"
+single partition: training rows / weights < 0.999,48000 / 8558
+"quarter-end premiums (Flatbed, Reefer; log points)","0.0319, 0.0137"
+quarter-end lambda,0.5

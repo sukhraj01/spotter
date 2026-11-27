@@ -1,0 +1,58 @@
+{
+ "status": "FROZEN CANDIDATE (tag candidate-final): Phase 2C adopted; blind-rebuild check of Phase 1 passed with notes (D1-D7), see docs/assumptions.md A48-A60",
+ "rolling_result_name": "P2C_BASE",
+ "features": {
+  "dow": true,
+  "dist_terms": true,
+  "market_index": "not used (Phase 1)",
+  "evidence": "reports/tables/p1_adopted.json; reports/tables/p2a_e4ab_decision.csv",
+  "spline": null,
+  "reg_equip": false,
+  "dow_equip": false,
+  "w_equip": false,
+  "structure_evidence": "reports/tables/p2c_e7_adopted.json; reports/tables/p2c_e7_decision.csv"
+ },
+ "outlier_treatment": {
+  "choice": "T0",
+  "evidence": "reports/tables/p2a_e1a_rule_check.csv; reports/tables/p2a_e1b_decision_rule.csv"
+ },
+ "level_adaptation": null,
+ "window": {
+  "choice": "S0 expanding",
+  "evidence": "reports/tables/p1_adopted.json"
+ },
+ "family": {
+  "choice": "log-linear (L2)",
+  "evidence": "reports/phase1_findings.md (P3 LightGBM comparison); reports/tables/p2a_e4ab_decision.csv"
+ },
+ "city": {
+  "choice": "incumbent",
+  "nn_km": null,
+  "base": "shared shrunk city effect (region-mean fallback k=6) + shrunk lane effect, lambda by nested time CV",
+  "evidence": "reports/tables/p2a_e3_decision.csv"
+ },
+ "residual_gbm": {
+  "adopted": false,
+  "evidence": "reports/tables/p2a_e4ab_decision.csv"
+ },
+ "quarter_end": {
+  "lambda": 0.5,
+  "applies_to": "December rows only, Flatbed and Reefer only, uniform across the month, no ramp; never November, never Dry Van, never the December chart (Dry Van)",
+  "evidence": "reports/tables/p2a_qe_adopted.json"
+ },
+ "december": "day-of-week calendar effect only; level = persistence of the training level; holiday effects cannot be learned from Jan-Oct",
+ "regions": {
+  "choice": "bagged",
+  "ks": [
+   6
+  ],
+  "n_per_k": 20,
+  "n_init": 10,
+  "adopted": "P2C_F2a",
+  "evidence": "reports/tables/p2c_regions_adopted.json; reports/tables/p2c_e6_paired.csv; reports/tables/p2c_e6_spread_comparison.csv"
+ },
+ "level_band": {
+  "kind": "symmetric +-1/+-2 x RMS of the six rolling-origin level errors (E1c); 'historical 2-month persistence error, not a forecast interval'",
+  "evidence": "reports/tables/p2c_level_band.json; reports/figures/december_with_band.png"
+ }
+}

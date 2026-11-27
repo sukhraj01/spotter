@@ -1,0 +1,18 @@
+done shipped
+done cv_unweighted
+done centre_mean
+done prior_unweighted
+done rcentre_unweighted
+done centre_zero
+CHECK shipped-reading C3b vs cached: max abs diff rolling $0.000000, holdout $0.000000
+CHECK shipped-reading K5 vs cached: max abs diff rolling $0.000000, holdout $0.000000
+
+### p3e_a2_k5_readings
+| reading            | description                                                                                               |   C3b_common_MAE |   C3b_mix_MAE |   K5_common_MAE |   K5_mix_MAE |   K5_minus_C3b_common |   K5_minus_C3b_mix |   mix_ci_lo |   mix_ci_hi |   K5_gain_mix |   K5_gain_common |   mean_K5_trees | clears_1.0_margin_mix   | clears_1.0_margin_common   |
+|:-------------------|:----------------------------------------------------------------------------------------------------------|-----------------:|--------------:|----------------:|-------------:|----------------------:|-------------------:|------------:|------------:|--------------:|-----------------:|----------------:|:------------------------|:---------------------------|
+| shipped            | shipped reading (weights in inner CV; median centring; weighted region prior; weighted residual centring) |           98.152 |        98.769 |          96.485 |       97.059 |                -1.666 |             -1.709 |      -1.949 |      -1.424 |         1.709 |            1.666 |         166.806 | True                    | True                       |
+| cv_unweighted      | weights NOT used in the inner CV that selects the shrinkage strengths                                     |           99.655 |       100.091 |          96.606 |       97.182 |                -3.049 |             -2.909 |      -3.453 |      -2.382 |         2.909 |            3.049 |         204.556 | True                    | True                       |
+| centre_mean        | weight rule centred at the mean of the first-pass residuals (not the median)                              |           98.157 |        98.774 |          96.432 |       97.008 |                -1.726 |             -1.766 |      -2.006 |      -1.497 |         1.766 |            1.726 |         159.556 | True                    | True                       |
+| prior_unweighted   | region-mean prior = unweighted mean                                                                       |           98.152 |        98.825 |          96.470 |       97.098 |                -1.682 |             -1.727 |      -1.973 |      -1.442 |         1.727 |            1.682 |         157.222 | True                    | True                       |
+| rcentre_unweighted | residual centred by the unweighted mean before the effects are formed                                     |           98.353 |        98.906 |          97.956 |       98.484 |                -0.397 |             -0.422 |      -0.681 |      -0.180 |         0.422 |            0.397 |          55.361 | False                   | False                      |
+| centre_zero        | weight rule centred at zero (|r|); the Phase 3C A3 reading R_a                                            |           98.157 |        98.774 |          96.432 |       97.008 |                -1.726 |             -1.766 |      -2.006 |      -1.497 |         1.766 |            1.726 |         159.556 | True                    | True                       |

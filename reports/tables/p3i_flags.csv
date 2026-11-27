@@ -1,0 +1,9 @@
+key,value,note
+train_any_weight_flag_pct,3.7145833333333336,"percent of train rows with a negative, capped or missing weight (union of the three flags)"
+validation_any_weight_flag_pct,5.058333333333334,"percent of validation rows with a negative, capped or missing weight (union of the three flags)"
+train_weight_was_negative_pct,0.6083333333333333,percent of train rows
+train_weight_at_cap_pct,2.5083333333333333,percent of train rows
+train_weight_missing_pct,0.625,percent of train rows
+validation_weight_was_negative_pct,1.2083333333333333,percent of validation rows
+validation_weight_at_cap_pct,2.5083333333333333,percent of validation rows
+validation_weight_missing_pct,1.375,percent of validation rows

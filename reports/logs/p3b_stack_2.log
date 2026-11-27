@@ -1,0 +1,6 @@
+[P3B_B4b] 435s, 36 fits
+  B4b: common MAE 101.10 mix 101.46 new 102.36 pooled 139.58
+[P3B_C4_T2_nodist] 377s, 36 fits
+  C4_T2_nodist: common MAE 103.07 mix 103.49 new 104.88 pooled 141.10
+[P3B_C4_T2_legacy] 24s, 36 fits
+  C4_T2_legacy: common MAE 101.31 mix 101.67 new 102.52 pooled 139.68

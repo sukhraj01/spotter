@@ -1,0 +1,6 @@
+| model                                      |   sd_pct_mean |   range_pct_mean |   mean_pairwise_abs_change_usd |   max_abs_diff_vs_unshuffled_usd |   reduction_vs_candidate_sd_pct |
+|:-------------------------------------------|--------------:|-----------------:|-------------------------------:|---------------------------------:|--------------------------------:|
+| candidate (50 random orderings, n_init=10) |         0.041 |            0.129 |                          1.007 |                          nan     |                           0.000 |
+| F1 (5 shuffled training-row orders)        |         0.000 |            0.000 |                          0.000 |                            0.000 |                         100.000 |
+| P2C_F2a (5 independent bags)               |         0.014 |            0.035 |                          0.391 |                          nan     |                          65.109 |
+| P2C_F2b (5 independent bags)               |         0.015 |            0.038 |                          0.415 |                          nan     |                          62.731 |

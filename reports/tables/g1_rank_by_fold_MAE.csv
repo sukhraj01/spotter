@@ -1,0 +1,5 @@
+baseline,A,B,C
+B0_global_median_rpm,3.0,4.0,4.0
+B1_equip_x_distbucket_median_rpm,1.0,2.0,2.0
+B2_lane_median_rpm_fallback_B1,4.0,3.0,3.0
+B3_ridge_log,2.0,1.0,1.0

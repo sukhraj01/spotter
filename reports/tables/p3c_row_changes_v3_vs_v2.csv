@@ -1,0 +1,14 @@
+group,value,rows,rows_changed,mean_chg_pct,mean_abs_chg_pct,max_abs_chg_pct,p95_abs_chg_pct,mean_chg_usd,max_abs_chg_usd
+all,all,12000.0,11999.0,0.0048,0.4359,2.9226,1.0286,1.4911,140.41
+equipment,Dry Van,6780.0,6779.0,-0.0009,0.4311,2.9226,1.027,1.08,135.2
+equipment,Flatbed,2169.0,2169.0,-0.011,0.4296,2.6014,1.0124,1.3084,114.78
+equipment,Reefer,3051.0,3051.0,0.0286,0.4509,2.8414,1.0428,2.5347,140.41
+new_city,all cities seen,10553.0,10552.0,-0.0036,0.4346,2.9226,1.0268,1.2521,140.41
+new_city,touches a city unseen in training,1447.0,1447.0,0.0665,0.445,2.8134,1.0516,3.2344,80.1
+month,11,5836.0,5835.0,0.0048,0.4403,2.7386,1.0462,1.4454,130.05
+month,12,6164.0,6164.0,0.0048,0.4317,2.9226,1.0018,1.5344,140.41
+pickup city (top 5 by mean |change|),Philadelphia,229.0,229.0,-0.2198,0.521,2.8414,1.3002,0.4777,136.64
+pickup city (top 5 by mean |change|),Jackson,118.0,118.0,0.2819,0.5079,2.1433,1.2485,3.2487,34.18
+pickup city (top 5 by mean |change|),Birmingham,85.0,85.0,0.2271,0.5005,2.5014,1.0803,2.7626,105.43
+pickup city (top 5 by mean |change|),Providence,107.0,107.0,0.0018,0.4917,2.0023,1.227,5.8673,88.35
+pickup city (top 5 by mean |change|),Shreveport,234.0,234.0,0.1827,0.4848,2.6054,1.1312,3.4093,58.88

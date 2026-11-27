@@ -1,0 +1,10 @@
+| distribution                   | model   |   mean_error_pct |   rms_pct |   expected_MAE_at_policy_s1 |   s_opt |   expected_MAE_at_s_opt |   gain_from_s_opt | policy_optimal   |
+|:-------------------------------|:--------|-----------------:|----------:|----------------------------:|--------:|------------------------:|------------------:|:-----------------|
+| (i) empirical (six origins)    | FINAL   |           -1.890 |     3.039 |                     137.245 |   1.030 |                 120.055 |            17.190 | False            |
+| (i) empirical (six origins)    | B3      |           -1.890 |     3.039 |                     147.421 |   1.030 |                 131.217 |            16.205 | False            |
+| (ii) normal(0, historical RMS) | FINAL   |           -0.000 |     2.993 |                     128.485 |   1.010 |                 126.871 |             1.614 | False            |
+| (ii) normal(0, historical RMS) | B3      |           -0.000 |     2.993 |                     139.299 |   1.010 |                 137.595 |             1.705 | False            |
+| (iii-a) empirical +1pp         | FINAL   |           -0.890 |     2.541 |                     127.097 |   1.020 |                 120.078 |             7.019 | False            |
+| (iii-a) empirical +1pp         | B3      |           -0.890 |     2.541 |                     138.058 |   1.020 |                 131.233 |             6.825 | False            |
+| (iii-b) empirical -1pp         | FINAL   |           -2.890 |     3.744 |                     151.293 |   1.040 |                 120.028 |            31.265 | False            |
+| (iii-b) empirical -1pp         | B3      |           -2.890 |     3.744 |                     160.141 |   1.040 |                 131.198 |            28.942 | False            |

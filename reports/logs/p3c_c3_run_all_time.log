@@ -1,0 +1,19 @@
+p3c_run_all.sh finished OK in 1086 s
+     1085.80 real      4166.31 user       486.47 sys
+           422297600  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             7452697  page reclaims
+                8539  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   1  signals received
+               53412  voluntary context switches
+            25156632  involuntary context switches
+            51356939  instructions retired
+            34616163  cycles elapsed
+              918080  peak memory footprint

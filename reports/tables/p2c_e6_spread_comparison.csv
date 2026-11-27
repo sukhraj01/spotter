@@ -1,0 +1,5 @@
+model,sd_pct_mean,range_pct_mean,mean_pairwise_abs_change_usd,max_abs_diff_vs_unshuffled_usd,reduction_vs_candidate_sd_pct
+"candidate (50 random orderings, n_init=10)",0.04139,0.12942,1.00658,,0.0
+F1 (5 shuffled training-row orders),0.0,0.0,0.0,0.0,100.0
+P2C_F2a (5 independent bags),0.01444,0.03485,0.39096,,65.10877
+P2C_F2b (5 independent bags),0.01542,0.03803,0.41489,,62.73128

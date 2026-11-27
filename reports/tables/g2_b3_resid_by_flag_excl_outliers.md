@@ -1,0 +1,20 @@
+| fold   | flag                |   value |    n |   mean_log_resid |     mae |
+|:-------|:--------------------|--------:|-----:|-----------------:|--------:|
+| A      | weight_at_cap       |       0 | 9399 |            0.052 | 161.620 |
+| A      | weight_at_cap       |       1 |  233 |            0.033 | 132.894 |
+| A      | weight_was_negative |       0 | 9564 |            0.052 | 160.706 |
+| A      | weight_was_negative |       1 |   68 |            0.019 | 191.862 |
+| A      | weight_missing      |       0 | 9578 |            0.051 | 160.727 |
+| A      | weight_missing      |       1 |   54 |            0.032 | 196.201 |
+| B      | weight_at_cap       |       0 | 9377 |            0.000 |  80.439 |
+| B      | weight_at_cap       |       1 |  225 |           -0.022 |  85.209 |
+| B      | weight_was_negative |       0 | 9565 |           -0.000 |  80.633 |
+| B      | weight_was_negative |       1 |   37 |            0.008 |  59.298 |
+| B      | weight_missing      |       0 | 9544 |           -0.000 |  80.283 |
+| B      | weight_missing      |       1 |   58 |           -0.012 | 124.537 |
+| C      | weight_at_cap       |       0 | 9196 |           -0.001 |  74.708 |
+| C      | weight_at_cap       |       1 |  254 |           -0.011 |  58.393 |
+| C      | weight_was_negative |       0 | 9392 |           -0.001 |  74.261 |
+| C      | weight_was_negative |       1 |   58 |           -0.016 |  75.689 |
+| C      | weight_missing      |       0 | 9385 |           -0.001 |  74.207 |
+| C      | weight_missing      |       1 |   65 |            0.012 |  83.274 |

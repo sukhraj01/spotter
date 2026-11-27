@@ -1,0 +1,15 @@
+key,value,note
+train_between_date_share,0.9780711657809328,variance of the per-row date mean / variance of market_index (share of its variance that sits between dates)
+train_n_dates,304,dates with a market_index
+train_daily_mean_min,0.7666395945945946,lowest daily mean
+train_daily_mean_max,1.4015922818791946,highest daily mean
+train_daily_mean_mean,1.0820262485815664,mean of the daily means
+validation_between_date_share,0.8888000680609542,variance of the per-row date mean / variance of market_index (share of its variance that sits between dates)
+validation_n_dates,61,dates with a market_index
+validation_daily_mean_min,0.8222457653061224,lowest daily mean
+validation_daily_mean_max,1.0445469897959183,highest daily mean
+validation_daily_mean_mean,0.9268049498824849,mean of the daily means
+val_dates_inside_train_daily_range,61,validation dates whose daily mean lies inside the training daily range
+val_dates_below_train_mean,61,validation dates whose daily mean is below the training mean of daily means
+mi_weekday_peak_to_trough_train,0.1961670453991451,"peak minus trough of the weekday deviation from the calendar-week mean, training, index points"
+mi_weekday_peak_to_trough_val,0.19262873690454285,"same, validation"

@@ -1,0 +1,9 @@
+key,value,note
+lane_rows,32,"training rows on the chart lane (pickup, delivery as in the chart file)"
+lane_rows_chart_equipment,21,of which the chart's equipment
+month_rows_min,1,fewest rows in one month
+month_rows_max,6,most rows in one month
+n_lanes,4014,distinct lanes in training
+lane_median_rows,10.0,median rows per lane
+lanes_larger,40,lanes with more rows than the chart lane
+share_of_train_pct,0.06666666666666667,"chart-lane share of all training rows, percent"

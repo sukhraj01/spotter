@@ -1,0 +1,16 @@
+[P3C_V3_shipped] 175s, 36 fits
+
+### p3c_c_shipped_vs_evaluated
+| part                        |     n |   max_abs_diff_usd |   max_rel_diff |
+|:----------------------------|------:|-------------------:|---------------:|
+| rolling R1-R6               | 57746 |              0.000 |          0.000 |
+| city holdout R4-R6 x 10     | 35737 |              0.000 |          0.000 |
+| mix MAE shipped / evaluated |     0 |             97.059 |         97.059 |
+harness run 176s
+
+### p3c_c2_order_independence
+|   shuffle_seed |   validation_rows |   max_abs_diff_usd |   n_different |   december_max_abs_diff |   december_n_different |
+|---------------:|------------------:|-------------------:|--------------:|------------------------:|-----------------------:|
+|          1.000 |         12000.000 |              0.000 |         0.000 |                   0.000 |                  0.000 |
+|          2.000 |         12000.000 |              0.000 |         0.000 |                   0.000 |                  0.000 |
+|          3.000 |         12000.000 |              0.000 |         0.000 |                   0.000 |                  0.000 |

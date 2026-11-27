@@ -1,0 +1,5 @@
+feature_set,AUC
+all features (no date),0.8719637916666667
+minus market_index,0.7503209956597223
+minus market_index & quote_signal,0.5679454305555556
+"minus MI, QS, geo (distance/equip/weight only)",0.5099548802083333

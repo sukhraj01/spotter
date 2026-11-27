@@ -1,0 +1,4 @@
+| frame      |   rows |   weight_was_negative |   weight_at_cap |   weight_missing |   market_index_missing |   weight_was_negative_pct |   weight_at_cap_pct |   weight_missing_pct |   market_index_missing_pct |
+|:-----------|-------:|----------------------:|----------------:|-----------------:|-----------------------:|--------------------------:|--------------------:|---------------------:|---------------------------:|
+| train_test |  48000 |                   292 |            1204 |              300 |                    374 |                     0.608 |               2.508 |                0.625 |                      0.779 |
+| validation |  12000 |                   145 |             301 |              165 |                    249 |                     1.208 |               2.508 |                1.375 |                      2.075 |

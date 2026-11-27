@@ -1,0 +1,2 @@
+n_cities,corr_origin_vs_dest_effect,spearman,spearman_p,split_half_reliability_origin,split_half_reliability_dest,disattenuated_corr,sd_origin_effect,sd_dest_effect
+64,0.9262,0.9166,0.0,0.829,0.8908,1.0778,0.018,0.018

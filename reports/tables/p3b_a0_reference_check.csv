@@ -1,0 +1,5 @@
+builder,origin,rep,n,max_abs_diff,max_rel_diff,secs
+src.final_model.build_spec,R6,,9523,0.0,0.0,9.785000085830688
+src.final_model.build_spec,R4,0.0,1648,0.0,0.0,7.290353775024414
+src.p3b_models.build_stack_spec (default hooks),R6,,9523,0.0,0.0,10.02366590499878
+src.p3b_models.build_stack_spec (default hooks),R4,0.0,1648,0.0,0.0,7.1459667682647705

@@ -1,0 +1,31 @@
+origin,comparison,n,max_abs_diff_usd,mean_abs_diff_usd,max_pct_diff
+R1,original own vs independent own,9732,0.3101,0.0259,0.006
+R1,original own vs independent forced eps=1.1,9732,0.3101,0.0259,0.006
+R1,original own vs independent forced eps=1.35,9732,15.0968,1.111,0.3158
+R1,original own vs independent forced eps=2.0,9732,38.3409,3.2376,0.7744
+R1,original own vs independent forced eps=3.0,9732,48.372,3.7723,0.9933
+R2,original own vs independent own,9696,6.6159,0.9375,0.2313
+R2,original own vs independent forced eps=1.1,9696,6.6159,0.9375,0.2313
+R2,original own vs independent forced eps=1.35,9696,0.0088,0.0004,0.0002
+R2,original own vs independent forced eps=2.0,9696,9.2125,0.9492,0.2485
+R2,original own vs independent forced eps=3.0,9696,13.3783,1.2259,0.3996
+R3,original own vs independent own,9695,0.5845,0.0165,0.012
+R3,original own vs independent forced eps=1.1,9695,21.3158,1.197,0.4536
+R3,original own vs independent forced eps=1.35,9695,11.0118,1.0327,0.1947
+R3,original own vs independent forced eps=2.0,9695,4.5388,0.4943,0.0924
+R3,original own vs independent forced eps=3.0,9695,0.5845,0.0165,0.012
+R4,original own vs independent own,9671,0.5879,0.0361,0.01
+R4,original own vs independent forced eps=1.1,9671,18.4162,1.2921,0.4271
+R4,original own vs independent forced eps=1.35,9671,9.2643,0.9066,0.2081
+R4,original own vs independent forced eps=2.0,9671,0.5879,0.0361,0.01
+R4,original own vs independent forced eps=3.0,9671,4.2891,0.4182,0.1054
+R5,original own vs independent own,9429,0.015,0.001,0.0003
+R5,original own vs independent forced eps=1.1,9429,10.1647,1.2203,0.1884
+R5,original own vs independent forced eps=1.35,9429,0.015,0.001,0.0003
+R5,original own vs independent forced eps=2.0,9429,14.3743,2.0507,0.3865
+R5,original own vs independent forced eps=3.0,9429,15.8533,2.3318,0.3998
+R6,original own vs independent own,9523,0.0024,0.0002,0.0
+R6,original own vs independent forced eps=1.1,9523,10.4923,0.6342,0.2128
+R6,original own vs independent forced eps=1.35,9523,0.0024,0.0002,0.0
+R6,original own vs independent forced eps=2.0,9523,10.6835,1.1726,0.2199
+R6,original own vs independent forced eps=3.0,9523,11.0013,1.5612,0.2763

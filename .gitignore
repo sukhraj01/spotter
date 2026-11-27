@@ -1,0 +1,9 @@
+data/*.csv
+.venv/
+__pycache__/
+.pytest_cache/
+reports/cache/
+.pkgs/
+.venv
+catboost_info/
+.venv-report/

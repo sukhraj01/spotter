@@ -1,0 +1,8 @@
+{
+ "chosen": "C0",
+ "treatment": "T0",
+ "level_adaptation": null,
+ "qualifiers": [],
+ "rule": "E1b non-inferiority rule, prespecified h=8",
+ "evidence": "reports/tables/p2a_e1b_decision_rule.csv"
+}

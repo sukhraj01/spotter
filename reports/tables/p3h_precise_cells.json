@@ -1,0 +1,112 @@
+[
+ {
+  "table": "p3_lgbm_vs_loglin",
+  "where": {
+   "treatment": "T0",
+   "scope": "common",
+   "subset": "all",
+   "metric": "MAE"
+  },
+  "col": "diff",
+  "value": 6.525115543426509,
+  "note": "P3_lgbm_T0 vs P3_loglin_T0, harness compare (B=1000, seed 42)"
+ },
+ {
+  "table": "p3_lgbm_vs_loglin",
+  "where": {
+   "treatment": "T0",
+   "scope": "common",
+   "subset": "all",
+   "metric": "MAE"
+  },
+  "col": "lo",
+  "value": 5.42086308729838,
+  "note": "same call"
+ },
+ {
+  "table": "p3_lgbm_vs_loglin",
+  "where": {
+   "treatment": "T0",
+   "scope": "common",
+   "subset": "all",
+   "metric": "MAE"
+  },
+  "col": "hi",
+  "value": 7.358419810679838,
+  "note": "same call"
+ },
+ {
+  "table": "p3e_a2_k5_readings",
+  "where": {
+   "reading": "shipped"
+  },
+  "col": "K5_minus_C3b_mix",
+  "value": -1.7091753004554988,
+  "note": "P3E_K5_shipped vs P3E_C3b_shipped, scope_table mix"
+ },
+ {
+  "table": "p3e_a2_k5_readings",
+  "where": {
+   "reading": "shipped"
+  },
+  "col": "mix_ci_lo",
+  "value": -1.949243851010332,
+  "note": "P3E_K5_shipped vs P3E_C3b_shipped, scope_table mix"
+ },
+ {
+  "table": "p3e_a2_k5_readings",
+  "where": {
+   "reading": "shipped"
+  },
+  "col": "mix_ci_hi",
+  "value": -1.424284845283389,
+  "note": "P3E_K5_shipped vs P3E_C3b_shipped, scope_table mix"
+ },
+ {
+  "table": "p3e_a2_k5_readings",
+  "where": {
+   "reading": "rcentre_unweighted"
+  },
+  "col": "K5_minus_C3b_mix",
+  "value": -0.4219872829716991,
+  "note": "P3E_K5_rcentre_unweighted vs P3E_C3b_rcentre_unweighted, scope_table mix"
+ },
+ {
+  "table": "p3e_a2_k5_readings",
+  "where": {
+   "reading": "rcentre_unweighted"
+  },
+  "col": "mix_ci_lo",
+  "value": -0.6805690316738758,
+  "note": "P3E_K5_rcentre_unweighted vs P3E_C3b_rcentre_unweighted, scope_table mix"
+ },
+ {
+  "table": "p3e_a2_k5_readings",
+  "where": {
+   "reading": "rcentre_unweighted"
+  },
+  "col": "mix_ci_hi",
+  "value": -0.18038529647993726,
+  "note": "P3E_K5_rcentre_unweighted vs P3E_C3b_rcentre_unweighted, scope_table mix"
+ },
+ {
+  "table": "p3f_b1_random_vs_forward",
+  "where": {
+   "scope": "pooled",
+   "contrast": "MAE final_random"
+  },
+  "col": "estimate",
+  "value": 116.82451829263557,
+  "note": "mean |random 5-fold prediction - label| over the pooled forward rows"
+ },
+ {
+  "table": "p3f_b1_random_vs_forward",
+  "where": {
+   "scope": "pooled",
+   "contrast": "MAE final_forward"
+  },
+  "col": "estimate",
+  "value": 140.4004617594515,
+  "note": "mean |forward prediction - label| over the pooled forward rows"
+ }
+]

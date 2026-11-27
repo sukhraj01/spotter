@@ -1,0 +1,14 @@
+group,value,rows,rows_changed,mean_chg_pct,mean_abs_chg_pct,max_abs_chg_pct,mean_chg_usd,max_abs_chg_usd
+all,all,12000.0,11997.0,0.0561,0.7001,3.7262,2.8246,158.85
+equipment,Dry Van,6780.0,6779.0,-0.01,0.6937,3.7262,0.6632,147.72
+equipment,Flatbed,2169.0,2168.0,0.0146,0.7033,3.6837,3.8214,148.89
+equipment,Reefer,3051.0,3050.0,0.2326,0.712,3.5828,6.9192,158.85
+new_city,False,10553.0,10550.0,0.0632,0.7338,3.7262,3.1378,158.85
+new_city,True,1447.0,1447.0,0.0044,0.4544,1.9483,0.541,97.11
+month,11,5836.0,5834.0,0.0858,0.7093,3.7262,3.3717,158.85
+month,12,6164.0,6163.0,0.0281,0.6913,3.4445,2.3067,153.82
+pickup city (top 5 by mean |change|),Providence,107.0,107.0,0.9642,1.1095,2.6059,31.1122,138.88
+pickup city (top 5 by mean |change|),Dallas,70.0,70.0,-1.065,1.106,2.4137,-20.3584,64.34
+pickup city (top 5 by mean |change|),St. Louis,72.0,72.0,0.9515,1.0428,2.8099,15.9297,81.49
+pickup city (top 5 by mean |change|),Grand Rapids,197.0,197.0,0.7586,0.9771,3.4435,13.7118,103.99
+pickup city (top 5 by mean |change|),Kansas City,245.0,245.0,0.7846,0.9625,3.7262,15.6219,136.09

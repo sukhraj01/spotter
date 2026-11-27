@@ -1,0 +1,14 @@
+group,value,rows,rows_changed,mean_chg_pct,mean_abs_chg_pct,max_abs_chg_pct,p95_abs_chg_pct,mean_chg_usd,max_abs_chg_usd
+all,all,12000.0,11995.0,0.061,0.8225,5.2583,2.0554,4.3158,247.06
+equipment,Dry Van,6780.0,6778.0,-0.0109,0.8121,4.5713,2.0283,1.7432,207.78
+equipment,Flatbed,2169.0,2167.0,0.0036,0.8127,3.8797,2.0562,5.1298,170.04
+equipment,Reefer,3051.0,3050.0,0.2614,0.8525,5.2583,2.1525,9.4539,247.06
+new_city,all cities seen,10553.0,10548.0,0.0597,0.8566,5.2583,2.1323,4.3899,247.06
+new_city,touches a city unseen in training,1447.0,1447.0,0.0705,0.5736,3.1673,1.4175,3.7753,162.23
+month,11,5836.0,5835.0,0.0906,0.8318,4.3572,2.1044,4.8171,181.55
+month,12,6164.0,6160.0,0.0328,0.8137,5.2583,2.0243,3.8411,247.06
+pickup city (top 5 by mean |change|),Providence,107.0,107.0,0.9669,1.1913,3.9773,2.7495,36.9795,180.29
+pickup city (top 5 by mean |change|),Baltimore,109.0,109.0,-0.7171,1.0578,3.0355,2.2741,-14.2767,84.79
+pickup city (top 5 by mean |change|),Philadelphia,229.0,229.0,0.3153,1.0461,5.2583,2.4352,18.0291,247.06
+pickup city (top 5 by mean |change|),Los Angeles,197.0,197.0,0.6036,1.0394,3.4728,2.4379,31.965,180.54
+pickup city (top 5 by mean |change|),Dallas,70.0,70.0,-0.9022,1.0121,2.4378,2.0885,-19.3281,73.52

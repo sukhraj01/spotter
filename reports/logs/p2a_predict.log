@@ -1,0 +1,10 @@
+validation: n=12000 mean 2356.3 min 199.1 max 6742.0
+december:   min 816.56 max 834.96 (day-of-week calendar effect only: LEVELS ARE PERSISTENCE-BASED)
+quarter-end lambda=0.5 premiums={'Flatbed': 0.03194971314306107, 'Reefer': 0.01372823796173274}
+Validated 12,000 final predictions.
+Validated 31 fixed December predictions.
+Created chart: outputs/candidate/scorer_results/candidate_december.png
+Final validation metrics are calculated by Spotter after submission.
+ 
+final_model runtime 13.8s
+predict.sh runtime: 15 s
